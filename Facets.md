@@ -1,6 +1,6 @@
 ## All (and objects)
 
-see: 1862-5 (Rocket ) for example
+see: 1862-5 (Rocket) for example
 
 * **Category** (es:categories) 'Locomotives and Rolling Stock' _note: possibly multiple_
 * **Date** (es:creation.date) '1829' _note: to - from_
