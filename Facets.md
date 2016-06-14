@@ -7,10 +7,8 @@ see: 1862-5 (Rocket ) for example
 * **Maker** (es:maker) 'Robert Stephenson' _note: possibly multiple, display as 'FirstName LastName'_
 * **User** (es: agents) 'Liverpool & Manchester Railway' _note: possibly multiple, display as 'Robert Stephenson'_
 * **On Display** (es:?) _note: objects_only_
-
 * **Museum** (es:TBD?) _note: full museum name not code_
 * **Location** (es:locations) [a museum location] 'Science Museum, Making the Modern World Gallery' _note:ideally based on location code lookup; but may not have these for launch; so use summary name for now_
-
 * **Type** (es:terms / es:name) [something off is going on here?] object type ie. 'steam locomotive' _note: possibly multiple_
 * **Place** (es:places) geographical place _note: possibly multiple_
 * **Image licence** (image copyright)(es:TBA)
