@@ -32,6 +32,7 @@ http://archives.sciencemuseumgroup.ac.uk/Details/archivescience/110000028
 * **Type** (TBA: Missing?) (bound volume | large format document | photograph)
 * **Date** (TBA: Missing?)
 * **Place** (TBA: Missing?)
+* **Terms** (TBA: Missing?)
 * **Creator** (es:creator) _note: possibly multiple_
 * **Organisation** (es:organisations) [TBA] _note: possibly multiple_
 * **Level** (es: level) 'series'
