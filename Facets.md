@@ -29,10 +29,10 @@ see: BAB/A/001 (The first drawing of the circular arrangement of the new engine)
 http://archives.sciencemuseumgroup.ac.uk/Details/archivescience/110000028
 
 * **Archive** (es:fonds.summary_title) _note: only in 'document' view_
-* **Type** (TBA: Missing?) (bound volume | large format document | photograph)
+* **Format** (TBA: Missing?) (bound volume | large format document | photograph)
 * **Date** (TBA: Missing?)
 * **Place** (TBA: Missing?)
-* **Terms** (TBA: Missing?)
+* **Type** 'thesaurus term' (TBA: Missing?)
 * **Creator** (es:creator) _note: possibly multiple_
 * **Organisation** (es:organisations) [TBA] _note: possibly multiple_
 * **Level** (es: level) 'series'
