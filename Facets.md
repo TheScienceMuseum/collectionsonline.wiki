@@ -8,6 +8,7 @@ see: 1862-5 (Rocket ) for example
 * **Date** (es:creation.date) '1829' _note: to - from_
 * **Maker** (es:maker) 'Robert Stephenson' _note: possibly multiple, display as 'FirstName LastName'_
 * **User** (es: agents) 'Liverpool & Manchester Railway' _note: possibly multiple, display as 'Robert Stephenson'_
+* **On Display** (es:?) _note: objects_only_
 
 * **Museum** (es:TBD?) _note: full museum name not code_
 * **Location** (es:locations) [a museum location] 'Science Museum, Making the Modern World Gallery' _note:ideally based on location code lookup; but may not have these for launch; so use summary name for now_
@@ -36,4 +37,4 @@ http://archives.sciencemuseumgroup.ac.uk/Details/archivescience/110000028
 * **Creator** (es:creator) _note: possibly multiple_
 * **Organisation** (es:organisations) [TBA] _note: possibly multiple_
 * **Level** (es: level) 'series'
-* **Image licence** (image copyright)(es:TBA)
+* **Image licence** (image copyright)(es:TBA) [CC BY-NC-SA | Commercial]
