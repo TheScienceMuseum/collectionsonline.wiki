@@ -34,3 +34,7 @@ Commits SHOULD be made often and SHOULD contain small chunks of changes.
 ## Reviewing pull requests
 
 A reviewer SHOULD comment on a PR (with a 👓 emoji) to indicate that they are beginning a code review. Questions about implementations SHOULD be raised inline at the appropriate position in the code. Bugs or errors MUST be raised giving a reason for the problem.
+
+## Issues
+
+Each sprint SHOULD have a milestone and set of issues associated with it. When working on an issue, developers MUST add the label "In progress" and assign themselves to the issue so that other developers do not start work on the same one.
