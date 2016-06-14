@@ -1,5 +1,3 @@
-# Facets
-
 ## All (and objects)
 
 see: 1862-5 (Rocket ) for example
