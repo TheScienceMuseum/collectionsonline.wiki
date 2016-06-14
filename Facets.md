@@ -4,8 +4,8 @@ see: 1862-5 (Rocket) for example
 
 * **Category** (es:categories) 'Locomotives and Rolling Stock' _note: possibly multiple_
 * **Date** (es:creation.date) '1829' _note: to - from_
-* **Maker** (es:maker) 'Robert Stephenson' _note: possibly multiple, display as 'FirstName LastName'_
-* **User** (es: agents) 'Liverpool & Manchester Railway' _note: possibly multiple, display as 'Robert Stephenson'_
+* **Maker** (es:maker) 'Robert Stephenson' _note: possibly multiple, display as 'FirstName LastName'if Individual flag = true_
+* **User** (es: agents) 'Liverpool & Manchester Railway' _note: possibly multiple, display as 'FirstName LastName' if Individual flag = true_
 * **On Display** (es:?) _note: objects_only_
 * **Museum** (es:TBD?) _note: full museum name not code_
 * **Location** (es:locations) [a museum location] 'Science Museum, Making the Modern World Gallery' _note:ideally based on location code lookup; but may not have these for launch; so use summary name for now_
