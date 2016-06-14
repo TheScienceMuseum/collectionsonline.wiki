@@ -30,7 +30,7 @@ see: BAB/A/001 (The first drawing of the circular arrangement of the new engine)
 http://archives.sciencemuseumgroup.ac.uk/Details/archivescience/110000028
 
 * **Archive** (es:fonds.summary_title) _note: only in 'document' view_
-* **Type** (TBA: Missing?) (book, document)
+* **Type** (TBA: Missing?) (bound volume | large format document | photograph)
 * **Date** (TBA: Missing?)
 * **Place** (TBA: Missing?)
 * **Creator** (es:creator) _note: possibly multiple_
