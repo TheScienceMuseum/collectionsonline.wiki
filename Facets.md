@@ -26,7 +26,7 @@
 | **Place** | obj | name + obj:terms  | Yes | Manchester  | Need to decide what to do when location isn't suitable for facet (ie. it's too long) |
 |          | doc | `missing`         | Yes       |           |              |
 |          | agent | n/a             |        |           |              |
-| **Image Licence**  | obj | `missing`          | Yes       | CC BY-NC-SA  / Commercial    | There could me multiple images assigned to a record each with differing licence terms                           |
+| **Image Licence**  | obj | `missing`          | Yes       | CC BY-NC-SA  / Commercial    | There could be multiple images assigned to a record each with differing licence terms                           |
 |          | doc | `missing`        | Yes       | CC BY-NC-SA         |                            |
 |          | agent | `missing`        | No       | CC BY-NC-SA     |                            |
 
@@ -49,9 +49,7 @@
 | **Type** |  `missing`        | Yes             | Engineering                    | thesaurus term (UKAT) |
 | **Creator** |  `missing`        | Yes             | Charles Babbage                           |
 | **Organisation** |  `missing`         | Yes             | Ferranti Ltd                           |
-| **Image Licence**  | obj | `missing`          | Yes       | CC BY-NC-SA  / Commercial  etc.  | There could me multiple images assigned to a record each with differing licence terms                           |
-|          | doc | `missing`        | Yes       | CC BY-NC-SA  / Commercial  etc.         |                            |
-|          | agent | `missing`        | No       | CC BY-NC-SA  / Commercial  etc.    |                            |
+| **Image Licence**  | doc | `missing`          | Yes       | CC BY-NC-SA  / Commercial  etc.  | There could be multiple images assigned to a record each with differing licence terms                           |
 
 ***
 
