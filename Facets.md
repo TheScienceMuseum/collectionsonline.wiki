@@ -49,7 +49,7 @@
 | **Type** |  `missing`        | Yes             | Engineering                    | thesaurus term (UKAT) |
 | **Creator** |  `missing`        | Yes             | Charles Babbage                           |
 | **Organisation** |  `missing`         | Yes             | Ferranti Ltd                           |
-| **Image Licence**  | doc | `missing`          | Yes       | CC BY-NC-SA  / Commercial  etc.  | There could be multiple images assigned to a record each with differing licence terms                           |
+| **Image Licence**  | `missing`          | Yes       | CC BY-NC-SA  / Commercial  etc.  | There could be multiple images assigned to a record each with differing licence terms                           |
 
 ***
 
