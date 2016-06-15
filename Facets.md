@@ -1,15 +1,15 @@
 ## All (and objects)
 
-see: 1862-5 (Rocket) for example
+see: 1862-5 (Rocket) for example or BAB for Archive document.
 
 * **Category** (es:categories) 'Locomotives and Rolling Stock' _note: possibly multiple_
 * **Date** (es:creation.date) '1829' _note: to - from_
-* **Maker** (es:maker) 'Robert Stephenson' _note: possibly multiple, display as 'FirstName LastName'if Individual flag = true_
+* **Maker** (object -> es:maker, document -> es:creator) 'Robert Stephenson' _note: possibly multiple, display as 'FirstName LastName'if Individual flag = true_
 * **User** (es: agents) 'Liverpool & Manchester Railway' _note: possibly multiple, display as 'FirstName LastName' if Individual flag = true_
 * **On Display** (es:?) _note: objects_only_
 * **Museum** (es:TBD?) _note: full museum name not code ie. Science Museum or National Railway Museum not SMG, NRM, MSI or NMeM_
 * **Location** (es:locations) [a museum location] 'Science Museum, Making the Modern World Gallery' _note:ideally based on location code lookup; but may not have these for launch; so use summary name for now_
-* **Type** (es:terms / es:name TBA) (we also want to add in the 'thesaurus terms' attached to a document TBA) object type ie. 'steam locomotive' _note: possibly multiple_ 
+* **Type** (object -> es:terms, documents ->> es:????) object type ie. 'steam locomotive' or document type = "Engineering" _note: possibly multiple_ 
 * **Place** (es:places) geographical place _note: possibly multiple_
 * **Image licence** (image copyright)(es:TBA)
 
