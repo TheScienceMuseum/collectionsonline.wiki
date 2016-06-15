@@ -3,52 +3,55 @@
 | **Label**  | **Document** | **Index Field**     | **Multiple**  | **Example**       | **Notes**      |
 |----------|-----------|--------|-----------|--------------------------------|----------------------------|
 | **Category** | obj | categories  | Yes      | Locomotives and Rolling Stock  |            |
-|          | doc | n/a             | n/a       | n/a                            |                            |
-|          | agent | n/a           | n/a       | n/a                            |                            |
+|          | doc | n/a             |        |                           |                            |
+|          | agent | n/a           |        |                            |                            |
 | **Date**     | obj | creation.date   | No | 1829                       | This facet is a to/from filter |                      
 |          | doc | `missing`       | Yes | 1829                           |                            |
 |          | agent | birth.date / death.date | to - from | 1829                        |                            |
 | **User**     | obj | agents          | Yes | Liverpool & Manchester Railway or Robert Stephenson | Could be an organisation or person (based on 'individual' field) |  
 |          | doc | `missing` |  |  | |
 |          | agent | n/a   |  |  | |
-| **On Display**  | `missing`      |      | Yes  |                            |
-|          | doc | n/a             | n/a       | n/a                            |                            |
-|          | agent | n/a           | n/a       | n/a                            |                            |
+| **On Display**  | obj | `missing`      |      | Yes  |                            |
+|          | doc | n/a             |        |                             |                            |
+|          | agent | n/a           |        |                           |                            |
 | **Museum**  | obj | `missing`    | No     | NRM, SMG, NMeM, MSI  |  Needs to be displayed as full museum name |
-|          | doc | n/a             | n/a       | n/a                            |                            |
-|          | agent | n/a           | n/a       | n/a                            |                            |
+|          | doc | n/a             |       |                            |                            |
+|          | agent | n/a           |        |                            |                            |
 | **Location** | obj | `TBA`    | No | Gallery Name  | Ideally this would use a location code but now we must use name, need to agree which value in index to use |
-|          | doc | n/a             | n/a       | n/a                            |                            |
-|          | agent | n/a           | n/a       | n/a                            |                            |
+|          | doc | n/a             |      |                             |                            |
+|          | agent | n/a           |        |                            |                            |
 | **Type** | obj | terms    | Yes | model locomotive or railway model| Need to decide if we use object 'name' or 'terms' (or both?); if object names we need to split on semicolon; in index. Some of the 'Term' values are legacy navigation terms (NRM Nav)|
 |          | doc | `missing`             | Yes       |  Engineering         |              |
-|          | agent | n/a             | n/a       |           |              |
+|          | agent | n/a             |        |           |              |
 | **Place** | obj | name + obj:terms  | Yes | Manchester  | Need to decide what to do when location isn't suitable for facet |
 |          | doc | `missing`         | Yes       |           |              |
-|          | agent | n/a             | n/a       |           |              |
-| **Image Licence**  | obj | `missing`          | Yes       | n/a       | There could me multiple images assigned to a record each with differing terms                           |
-|          | doc | `missing`        | Yes       | n/a         |                            |
-|          | agent | `missing`        | No       | n/a      |                            |
+|          | agent | n/a             |        |           |              |
+| **Image Licence**  | obj | `missing`          | Yes       | CC BY-NC-SA  / Commercial    | There could me multiple images assigned to a record each with differing licence terms                           |
+|          | doc | `missing`        | Yes       | CC BY-NC-SA         |                            |
+|          | agent | `missing`        | No       | CC BY-NC-SA     |                            |
 
 ## People (and Organisations)
 
 | **Label**    | **Doc/Index Field**     | **Multiple**  | **Example**             | **Notes**      |
 |----------|---------------------|-----------|--------------------------------|----------------------------|
-| Occupation | occupation        | Yes       | railway engineer / civil engineer     |                            |
-| Place born | location        | No       | Willington Quay     |                            |
-| Date born | birth.date        | No       | 1981     |                            |
+| **Occupation** | occupation        | Yes       | railway engineer / civil engineer     |                            |
+| **Place born** | location        | No       | Willington Quay     |                            |
+| **Date born** | birth.date        | No       | 1981     |                            |
 
 ## Documents/Archives
 
 | **Label**    | **Doc/Index Field**     | **Multiple**  | **Example**             | **Notes**      |
 |----------|---------------------|-----------|--------------------------------|----------------------------|
-| Archive | fonds.summary_title        | No       | The Babbage Archive     |          |
-| Format | `missing`     | Yes       | bound volume, large format document or photograph   |  |            
-| Date |  `missing`        | Yes       | 1891      | Could have both single and to-from values                           |
-| Place |  `missing`        | Yes             | London                           |
-| Type |  `missing`        | Yes             | Engineering                    | thesaurus term (UKAT) |
-| Creator |  `missing`        | Yes             | Charles Babbage                           |
-| Organisation |  `missing`         | Yes             | Ferranti Ltd                           |
+| **Archive** | fonds.summary_title        | No       | The Babbage Archive     |          |
+| **Format** | `missing`     | Yes       | bound volume, large format document or photograph   |  |            
+| **Date** |  `missing`        | Yes       | 1891      | Could have both single and to-from values                           |
+| **Place** |  `missing`        | Yes             | London                           |
+| **Type** |  `missing`        | Yes             | Engineering                    | thesaurus term (UKAT) |
+| **Creator** |  `missing`        | Yes             | Charles Babbage                           |
+| **Organisation** |  `missing`         | Yes             | Ferranti Ltd                           |
+| **Image Licence**  | obj | `missing`          | Yes       | CC BY-NC-SA  / Commercial  etc.  | There could me multiple images assigned to a record each with differing licence terms                           |
+|          | doc | `missing`        | Yes       | CC BY-NC-SA  / Commercial  etc.         |                            |
+|          | agent | `missing`        | No       | CC BY-NC-SA  / Commercial  etc.    |                            |
 
 ***
 
