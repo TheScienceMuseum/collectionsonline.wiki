@@ -105,8 +105,12 @@ Content-Type: application/vnd.api+json
 ## `GET /search/objects`
 Search restricted to objects in the collections. See `GET /search` for parameters.
 
-## `GET /search/agents` (ALIASED as `GET /search/people`)
+## `GET /search/agents`
+(ALIASED as `GET /search/people`)
+
 Search restricted to people in the collections. See `GET /search` for parameters.
 
-## `GET /search/archive` (ALIASED as `GET /search/documents`)
+## `GET /search/archive`
+(ALIASED as `GET /search/documents`)
+
 Search restricted to documents in the collections. See `GET /search` for parameters.
