@@ -1,6 +1,7 @@
 # Collections Online API
 
 ## `GET /search`
+Search all collections.
 
 ### Parameters
 
@@ -19,8 +20,9 @@ To comply with the [jsonapi](http://jsonapi.org) spec these filters are also ava
 
 | Name           | Type    | Required | Description                                              |
 |----------------|:-------:|:--------:|----------------------------------------------------------|
-| date_from      | date    | No       | e.g. 1829, 1900-12 or 1984-04-19                         |
-| date_to        | date    | No       | e.g. 1829, 1900-12 or 1984-04-19                         |
+| date[from]     | date    | No       | e.g. 1829, 1900-12 or 1984-04-19                         |
+| date[to]       | date    | No       | e.g. 1829, 1900-12 or 1984-04-19                         |
+| places         | string  | No       | Associated geographical places                           |
 
 ##### Objects
 
@@ -38,10 +40,9 @@ To comply with the [jsonapi](http://jsonapi.org) spec these filters are also ava
 
 | Name           | Type    | Required | Description                                              |
 |----------------|:-------:|:--------:|----------------------------------------------------------|
-| birth_place    | string  | No       | Name of place person was born                            |
-| birth_date     | date    | No       | ALIAS for "date_from"                                    |
-| death_date     | date    | No       | ALIAS for "date_to"                                      |
-| places         | string  | No       | Associated geographical places                           |
+| birth[place]   | string  | No       | Name of place person was born                            |
+| birth[date]    | date    | No       | ALIAS for "date[from]"                                   |
+| death[date]    | date    | No       | ALIAS for "date[to]"                                     |
 
 ##### Documents
 
@@ -50,8 +51,10 @@ To comply with the [jsonapi](http://jsonapi.org) spec these filters are also ava
 | type           | string  | No       | e.g. Engineering                                         |
 | people         | string  | No       | Associated people e.g. Robert Stephenson                 |
 | organisations  | string  | No       | ALIAS for "people" e.g. Liverpool & Manchester Railway   |
-| places         | string  | No       | Associated geographical places                           |
-| image_licences | string  | No       | Licence types for imagery                                |
+| archive        | string  | No       | Name of archive                                          |
+| formats        | string  | No       | e.g. bound volume, large format document or photograph   |
+| creator        | string  | No       | Name of creator                                          |
+| image_licences | string  | No       | Licence types for imagery e.g. CC BY-NC-SA               |
 
 ### Example
 
@@ -98,3 +101,12 @@ Content-Type: application/vnd.api+json
   ]
 }
 ```
+
+## `GET /search/objects`
+Search restricted to objects in the collections. See `GET /search` for parameters.
+
+## `GET /search/agents` (ALIASED as `GET /search/people`)
+Search restricted to people in the collections. See `GET /search` for parameters.
+
+## `GET /search/archive` (ALIASED as `GET /search/documents`)
+Search restricted to documents in the collections. See `GET /search` for parameters.
