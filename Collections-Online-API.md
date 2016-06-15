@@ -8,8 +8,8 @@ Search all collections.
 | Name           | Type    | Required | Description                                              |
 |----------------|:-------:|:--------:|----------------------------------------------------------|
 | q              | string  | Yes      | Search term                                              |
-| page[number]   | integer | Yes      | Zero indexed pagination page number to retrieve          |
-| page[size]     | integer | Yes      | Pagination page size (default 50)                        |
+| page[number]   | integer | No       | Zero indexed pagination page number to retrieve          |
+| page[size]     | integer | No       | Pagination page size (default 50)                        |
 
 #### Facet filter parameters
 (Plural parameters are optionally multiple)
