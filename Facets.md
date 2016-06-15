@@ -1,37 +1,57 @@
-## All (and objects)
+## All (and Objects)
 
-see: 1862-5 (Rocket) for example or BAB for Archive document.
-
-* **Category** (es:categories) 'Locomotives and Rolling Stock' _note: possibly multiple_
-* **Date** (es:creation.date) '1829' _note: to - from_
-* **Maker** (object -> es:maker, document -> es:creator) 'Robert Stephenson' _note: possibly multiple, display as 'FirstName LastName'if Individual flag = true_
-* **User** (es: agents) 'Liverpool & Manchester Railway' _note: possibly multiple, display as 'FirstName LastName' if Individual flag = true_
-* **On Display** (es:?) _note: objects_only_
-* **Museum** (es:TBD?) _note: full museum name not code ie. Science Museum or National Railway Museum not SMG, NRM, MSI or NMeM_
-* **Location** (es:locations) [a museum location] 'Science Museum, Making the Modern World Gallery' _note:ideally based on location code lookup; but may not have these for launch; so use summary name for now_
-* **Type** (object -> es:terms, documents ->> es:????) object type ie. 'steam locomotive' or document type = "Engineering" _note: possibly multiple_ 
-* **Place** (es:places) geographical place _note: possibly multiple_
-* **Image licence** (image copyright)(es:TBA)
+| **Label**  | **Document** | **Index Field**     | **Multiple**  | **Example**       | **Notes**      |
+|----------|-----------|--------|-----------|--------------------------------|----------------------------|
+| **Category** | obj | categories  | True      | Locomotives and Rolling Stock  |            |
+|          | doc | n/a             | n/a       | n/a                            |                            |
+|          | agent | n/a           | n/a       | n/a                            |                            |
+| **Date**     | obj | creation.date   | False | 1829                       | This facet is a to/from filter |                      
+|          | doc | `missing`       | True | 1829                           |                            |
+|          | agent | birth.date / death.date | to - from | 1829                        |                            |
+| **User**     | obj | agents          | True | Liverpool & Manchester Railway or Robert Stephenson | Could be an organisation or person (based on 'individual' field) |  
+|          | doc | `missing` |  |  | |
+|          | agent | n/a   |  |  | |
+| **On Display**  | 'obj:missing'      |      | True  |                            |
+|          | doc | n/a             | n/a       | n/a                            |                            |
+|          | agent | n/a           | n/a       | n/a                            |                            |
+| **Museum**  | obj | `missing`    | False     | NRM, SMG, NMeM, MSI  |  Needs to be displayed as full museum name |
+|          | doc | n/a             | n/a       | n/a                            |                            |
+|          | agent | n/a           | n/a       | n/a                            |                            |
+| **Location** | obj | `TBA`    | False | Gallery Name  | Ideally this would use a location code but now we must use name, need to agree which value in index to use |
+|          | doc | n/a             | n/a       | n/a                            |                            |
+|          | agent | n/a           | n/a       | n/a                            |                            |
+| **Type** | obj | terms    | True | model locomotive or  | Need to decide if we use object name or terms; if object names we need to split on semicolon; in index |
+|          | doc | `missing`             | True       |  Engineering         |              |
+|          | agent | n/a             | False       |           |              |
+| **Place** | obj | name + obj:terms  | True | Manchester  | Need to decide what to do when location isn't suitable for facet |
+|          | doc | `missing`         | True       |           |              |
+|          | agent | n/a             | False       |           |              |
+| **Image Licence**  | `obj:missing`          | True       | n/a       | There could me multiple images assigned to a record each with differing terms                           |
+|          | doc | `missing`        | True       | n/a         |                            |
+|          | agent | `missing`        | False       | n/a      |                            |
 
 ## People (and Organisations)
 
-see: smgc-agent-2735 (Robert Stephenson) for example
-
-* **Occupation** (es:occupation) 'railway engineer' and 'civil engineer' _note: possibly multiple_
-* **Place born** (es:location) 'Willington Quay' (questions re. accuracy, town or exact place?)
-* **Date born** (es: birth.date) _note: to - from_
+| **Label**    | **Doc/Index Field**     | **Multiple**  | **Example**             | **Notes**      |
+|----------|---------------------|-----------|--------------------------------|----------------------------|
+| Occupation | occupation        | True       | railway engineer / civil engineer     |                            |
+| Place born | location        | False       | Willington Quay     |                            |
+| Date born | birth.date        | False       | n/a      |                            |
 
 ## Documents/Archives
 
-see: BAB/A/001 (The first drawing of the circular arrangement of the new engine) for example
-http://archives.sciencemuseumgroup.ac.uk/Details/archivescience/110000028
+| **Label**    | **Doc/Index Field**     | **Multiple**  | **Example**             | **Notes**      |
+|----------|---------------------|-----------|--------------------------------|----------------------------|
+| Archive | fonds.summary_title        | False       | The Babbage Archive     |          |
+| Format | `missing`     | True       | bound volume, large format document or photograph   |  |            
+| Date |  `missing`        | True       | 1891      | Could have both single and to-from values                           |
+| Place |  `missing`        | True             | London                           |
+| Type |  `missing`        | True             | Engineering                    | thesaurus term (UKAT) |
+| Creator |  `missing`        | True             | Charles Babbage                           |
+| Organisation |  `missing`         | True             | Ferranti Ltd                           |
 
-* **Archive** (es:fonds.summary_title) _note: only in 'document' view_
-* **Format** (TBA: Missing?) (bound volume | large format document | photograph)
-* **Date** (TBA: Missing?)
-* **Place** (TBA: Missing?)
-* **Type** 'thesaurus term' (TBA: Missing?)
-* **Creator** (es:creator) _note: possibly multiple_
-* **Organisation** (es:organisations) [TBA] _note: possibly multiple_
-* **Level** (es: level) 'series'
-* **Image licence** (image copyright)(es:TBA) [CC BY-NC-SA | Commercial]
+***
+
+* See 1862-5 (Rocket) for example or BAB for Archive document.
+* See smgc-agent-2735 (Robert Stephenson) for example
+* See: BAB/A/001 (The first drawing of the circular arrangement of the new engine) for example http://archives.sciencemuseumgroup.ac.uk/Details/archivescience/110000028
