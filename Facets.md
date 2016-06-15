@@ -23,7 +23,7 @@
 | **Type** | obj | terms    | Yes | model locomotive or railway model| Need to decide if we use object 'name' or 'terms' (or both?); if object names we need to split on semicolon; in index. Some of the 'Term' values are legacy navigation terms (NRM Nav)|
 |          | doc | `missing`             | Yes       |  Engineering         |              |
 |          | agent | n/a             |        |           |              |
-| **Place** | obj | name + obj:terms  | Yes | Manchester  | Need to decide what to do when location isn't suitable for facet |
+| **Place** | obj | name + obj:terms  | Yes | Manchester  | Need to decide what to do when location isn't suitable for facet (ie. it's too long) |
 |          | doc | `missing`         | Yes       |           |              |
 |          | agent | n/a             |        |           |              |
 | **Image Licence**  | obj | `missing`          | Yes       | CC BY-NC-SA  / Commercial    | There could me multiple images assigned to a record each with differing licence terms                           |
