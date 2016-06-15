@@ -20,13 +20,13 @@
 | **Location** | obj | `TBA`    | No | Gallery Name  | Ideally this would use a location code but now we must use name, need to agree which value in index to use |
 |          | doc | n/a             | n/a       | n/a                            |                            |
 |          | agent | n/a           | n/a       | n/a                            |                            |
-| **Type** | obj | terms    | Yes | model locomotive or railway model| Need to decide if we use object name or terms; if object names we need to split on semicolon; in index. Some of these values are legacy navigation terms (NRM Nav)|
+| **Type** | obj | terms    | Yes | model locomotive or railway model| Need to decide if we use object 'name' or 'terms' (or both?); if object names we need to split on semicolon; in index. Some of the 'Term' values are legacy navigation terms (NRM Nav)|
 |          | doc | `missing`             | Yes       |  Engineering         |              |
 |          | agent | n/a             | No       |           |              |
 | **Place** | obj | name + obj:terms  | Yes | Manchester  | Need to decide what to do when location isn't suitable for facet |
 |          | doc | `missing`         | Yes       |           |              |
 |          | agent | n/a             | No       |           |              |
-| **Image Licence**  | `missing`          | Yes       | n/a       | There could me multiple images assianed to a record each with differing terms                           |
+| **Image Licence**  | `missing`          | Yes       | n/a       | There could me multiple images assigned to a record each with differing terms                           |
 |          | doc | `missing`        | Yes       | n/a         |                            |
 |          | agent | `missing`        | No       | n/a      |                            |
 
