@@ -11,7 +11,7 @@
 | **User**     | obj | agents          | True | Liverpool & Manchester Railway or Robert Stephenson | Could be an organisation or person (based on 'individual' field) |  
 |          | doc | `missing` |  |  | |
 |          | agent | n/a   |  |  | |
-| **On Display**  | 'obj:missing'      |      | True  |                            |
+| **On Display**  | `missing`      |      | True  |                            |
 |          | doc | n/a             | n/a       | n/a                            |                            |
 |          | agent | n/a           | n/a       | n/a                            |                            |
 | **Museum**  | obj | `missing`    | False     | NRM, SMG, NMeM, MSI  |  Needs to be displayed as full museum name |
