@@ -17,7 +17,7 @@
 | **Museum**  | obj | `missing`    | No     | NRM, SMG, NMeM, MSI  |  Needs to be displayed as full museum name |
 |          | doc | n/a             |       |                            |                            |
 |          | agent | n/a           |        |                            |                            |
-| **Location** | obj | `TBA`    | No | Gallery Name  | Ideally this would use a location code but now we must use name, need to agree which value in index to use |
+| **Location** | obj | `TBA`    | No | Gallery Name  | Ideally this would use a location code and a mapping file,but now we should just use the human readable name; need to agree which value in index to use |
 |          | doc | n/a             |      |                             |                            |
 |          | agent | n/a           |        |                            |                            |
 | **Type** | obj | terms    | Yes | model locomotive or railway model| Need to decide if we use object 'name' or 'terms' (or both?); if object names we need to split on semicolon; in index. Some of the 'Term' values are legacy navigation terms (NRM Nav)|
