@@ -26,7 +26,7 @@
 | **Place** | obj | name + obj:terms  | Yes | Manchester  | Need to decide what to do when location isn't suitable for facet |
 |          | doc | `missing`         | Yes       |           |              |
 |          | agent | n/a             | No       |           |              |
-| **Image Licence**  | `missing`          | Yes       | n/a       | There could me multiple images assigned to a record each with differing terms                           |
+| **Image Licence**  | obj | `missing`          | Yes       | n/a       | There could me multiple images assigned to a record each with differing terms                           |
 |          | doc | `missing`        | Yes       | n/a         |                            |
 |          | agent | `missing`        | No       | n/a      |                            |
 
