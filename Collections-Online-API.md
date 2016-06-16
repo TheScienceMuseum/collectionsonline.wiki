@@ -55,7 +55,6 @@ To comply with the [jsonapi](http://jsonapi.org) spec these filters are also ava
 | archive        | string  | No       | Name of archive                                          |
 | formats        | string  | No       | e.g. bound volume, large format document or photograph   |
 | creator        | string  | No       | Name of creator                                          |
-| has_image      | boolean | No       | Whether document has an image                            |
 | image_licences | string  | No       | Licence types for imagery e.g. CC BY-NC-SA               |
 
 #### Example
@@ -89,7 +88,19 @@ GET /search?q=Charles&page[number]=3&page[size]=1 HTTP/1.1
     }
   ],
   "meta": {
-    "total_pages": 8
+    "total_pages": 8,
+    "filters": {
+      "birth[place]": [
+        {
+          "value": "London",
+          "count": 2
+        },
+        {
+          "value": "Portsmouth",
+          "count": 1
+        }
+      ]
+    }
   },
   "links": {
     "first": "http://www.sciencemuseum.org.uk/search?q=Charles&page[number]=0&page[size]=1",
@@ -123,21 +134,30 @@ Get data for the given resource ID.
 | id             | string  | Yes      | Resource ID                                              |
 | slug           | string  | No       | Optional (ignored) SEO friendly slug                     |
 
----
+#### Example
 
-### `GET /objects/{id}/relationships/objects`
-### `GET /objects/{id}/relationships/people`
-### `GET /objects/{id}/relationships/documents`
-### `GET /people/{id}/relationships/objects`
-### `GET /people/{id}/relationships/people`
-### `GET /people/{id}/relationships/documents`
-### `GET /documents/{id}/relationships/objects`
-### `GET /documents/{id}/relationships/people`
-### `GET /documents/{id}/relationships/documents`
-Get related resources for the given resource ID. Note these are required by the JSONAPI spec but won't be used by the website
+```js
+GET /objects/smgc-object-62287/slide-punch-45-column-round-hole-c-1914 HTTP/1.1
+```
 
-#### Path parameters
+```js
+// HTTP/1.1 200 OK
+// Content-Type: application/vnd.api+json
 
-| Name           | Type    | Required | Description                                              |
-|----------------|:-------:|:--------:|----------------------------------------------------------|
-| id             | string  | Yes      | Object ID                                                |
+{
+  "data": {
+    "type": "objects",
+    "id": "smga-objects-26803",
+    "attributes": {
+      // Resource attributes TBC
+    },
+    "relationships": {
+      // Resource relationships TBC
+      // Format: http://jsonapi.org/format/#document-compound-documents
+    },
+    "links": {
+      "self": "http://www.sciencemuseum.org.uk/objects/smgc-object-62287/slide-punch-45-column-round-hole-c-1914"
+    }
+  }
+}
+```
