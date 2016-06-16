@@ -1,15 +1,17 @@
 # Collections Online API
+The Collections Online API follows the [JSONAPI](http://jsonapi.org) specification.
 
 ## `GET /search`
 Search all collections.
 
-### Parameters
+### Query parameters
 
 | Name           | Type    | Required | Description                                              |
 |----------------|:-------:|:--------:|----------------------------------------------------------|
 | q              | string  | Yes      | Search term                                              |
 | page[number]   | integer | No       | Zero indexed pagination page number to retrieve          |
-| page[size]     | integer | No       | Pagination page size (default 50)                        |
+| page[size]     | integer | No       | Pagination page size (default 50, max 100)               |
+| fields[TYPE]   | string  | No       | CSV fields to return for a resource TYPE                 |
 
 #### Facet filter parameters
 (Plural parameters are optionally multiple)
@@ -54,63 +56,82 @@ To comply with the [jsonapi](http://jsonapi.org) spec these filters are also ava
 | archive        | string  | No       | Name of archive                                          |
 | formats        | string  | No       | e.g. bound volume, large format document or photograph   |
 | creator        | string  | No       | Name of creator                                          |
+| has_image      | boolean | No       | Whether document has an image                            |
 | image_licences | string  | No       | Licence types for imagery e.g. CC BY-NC-SA               |
 
 ### Example
 
-```
+```js
 GET /search?q=Charles&page[number]=3&page[size]=1 HTTP/1.1
 ```
 
-```json
-HTTP/1.1 200 OK
-Content-Type: application/vnd.api+json
+```js
+// HTTP/1.1 200 OK
+// Content-Type: application/vnd.api+json
 
 {
+  "data": [
+    {
+      "type": "people", // or objects or documents
+      "id": "smga-people-26803",
+      "attributes": {
+        // Resource attributes TBC
+      },
+      "relationships": {
+        // Resource relationships TBC
+        // Format: http://jsonapi.org/format/#document-compound-documents
+      },
+      "meta": {
+        "score": 0.076713204 // Relevance of result
+      },
+      "links": {
+        "self": "http://www.sciencemuseum.org.uk/people/smga-people-26803" // Link to this resource
+      }
+    }
+  ],
   "meta": {
-    "total-pages": 8
+    "total_pages": 8
   },
   "links": {
     "first": "http://www.sciencemuseum.org.uk/search?q=Charles&page[number]=0&page[size]=1",
     "last": "http://www.sciencemuseum.org.uk/search?q=Charles&page[number]=8&page[size]=1",
     "prev": "http://www.sciencemuseum.org.uk/search?q=Charles&page[number]=2&page[size]=1",
     "next": "http://www.sciencemuseum.org.uk/search?q=Charles&page[number]=4&page[size]=1"
-  },
-  "data": [
-    {
-      "type": "agent",
-      "id": "smga-agent-26803",
-      "score": null,
-      "attributes": {
-        "description": [
-          {
-            "type": "biography",
-            "value": "Charles Knight was born in Windsor in 1791, the son of a bookseller and printer, to whom he was apprenticed in 1805. He worked with his father for three years, learning the print trade. In 1810, Knight founded an unsuccessful reading club for young men in Windsor. On completion of his apprenticeship in 1812, he became the joint proprietor with his father and the sole editor of the Windsor and Eton Express, the borough's first newspaper. In 1818 he was appointed as an overseer of the poor. This role perhaps influenced his denouncement, in 1819, of cheap publications as irreligious and anti-government. Knight called for the provision of more ‘healthful’ literature, and in 1820 he started publication of a monthly serial entitled the Plain Englishman. This was followed in 1823 by Knight's Quarterly Magazine. From 1827 Knight was a reader and superintendent for the publications of the Society for the Diffusion of Useful Knowledge (SDUK), and the following year he undertook a tour of the midlands industrial towns to organize local committees for the SDUK. In 1832 Knight began publication of the Penny Magazine, which was aimed primarily at a working-class readership and served up a wholesome diet of informative articles on art, literature, natural history, science, history, and biography (but not politics or religion). Knight became an early member of the Reform Club in 1834, and in 1837 played a part in the establishment of the penny post. He became publisher to the General Board of Health in 1853, and in 1855 acted as a juror at the Paris Universal Exhibition. Charles Knight died at Addlestone, Surrey on 9 March 1873. A gateway was erected in his memory at the cemetery adjacent to Bachelors Acre in Windsor, where he was buried."
-          }
-        ],
-        "name": [
-          {
-            "primary": true,
-            "type": "full name",
-            "value": "Knight, Charles"
-          }
-        ],
-        "summary_title": "Knight, Charles",
-      }
-    }
-  ]
+  }
 }
 ```
+
+**TODO: Define response attributes and relationships for each resource type**
 
 ## `GET /search/objects`
 Search restricted to objects in the collections. See `GET /search` for parameters.
 
-## `GET /search/agents`
-(ALIASED as `GET /search/people`)
-
+## `GET /search/people`
 Search restricted to people in the collections. See `GET /search` for parameters.
 
-## `GET /search/archive`
-(ALIASED as `GET /search/documents`)
-
+## `GET /search/documents`
 Search restricted to documents in the collections. See `GET /search` for parameters.
+
+## `GET /objects/{id}/{slug?}`
+Get data for the given object ID. Optional (ignored) SEO friendly slug.
+
+## `GET /objects/{id}/relationships/objects`
+## `GET /objects/{id}/relationships/people`
+## `GET /objects/{id}/relationships/documents`
+Get related resources for the given object.
+
+## `GET /people/{id}/{slug?}`
+Get data for the given person ID. Optional (ignored) SEO friendly slug.
+
+## `GET /people/{id}/relationships/objects`
+## `GET /people/{id}/relationships/people`
+## `GET /people/{id}/relationships/documents`
+Get related resources for the given person.
+
+## `GET /documents/{id}/{slug?}`
+Get data for the given document ID. Optional (ignored) SEO friendly slug.
+
+## `GET /documents/{id}/relationships/objects`
+## `GET /documents/{id}/relationships/people`
+## `GET /documents/{id}/relationships/documents`
+Get related resources for the given document.
