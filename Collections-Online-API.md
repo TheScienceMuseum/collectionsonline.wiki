@@ -1,10 +1,9 @@
-# Collections Online API
 The Collections Online API follows the [JSONAPI](http://jsonapi.org) specification.
 
-## `GET /search`
+### `GET /search`
 Search all collections.
 
-### Query parameters
+#### Query parameters
 
 | Name           | Type    | Required | Description                                              |
 |----------------|:-------:|:--------:|----------------------------------------------------------|
@@ -13,12 +12,12 @@ Search all collections.
 | page[size]     | integer | No       | Pagination page size (default 50, max 100)               |
 | fields[TYPE]   | string  | No       | CSV fields to return for a resource TYPE                 |
 
-#### Facet filter parameters
+##### Facet filter parameters
 (Plural parameters are optionally multiple)
 
 To comply with the [jsonapi](http://jsonapi.org) spec these filters are also available as `filter[PARAM_NAME]`.
 
-##### All
+###### All
 
 | Name           | Type    | Required | Description                                              |
 |----------------|:-------:|:--------:|----------------------------------------------------------|
@@ -26,7 +25,7 @@ To comply with the [jsonapi](http://jsonapi.org) spec these filters are also ava
 | date[to]       | date    | No       | e.g. 1829, 1900-12 or 1984-04-19                         |
 | places         | string  | No       | Associated geographical places                           |
 
-##### Objects
+###### Objects
 
 | Name           | Type    | Required | Description                                              |
 |----------------|:-------:|:--------:|----------------------------------------------------------|
@@ -38,7 +37,7 @@ To comply with the [jsonapi](http://jsonapi.org) spec these filters are also ava
 | on_display     | booelan | No       | Whether object is currently on display                   |
 | location       | string  | No       | Object's current museum location (only if on_display)    |
 
-##### People
+###### People
 
 | Name           | Type    | Required | Description                                              |
 |----------------|:-------:|:--------:|----------------------------------------------------------|
@@ -46,7 +45,7 @@ To comply with the [jsonapi](http://jsonapi.org) spec these filters are also ava
 | birth[date]    | date    | No       | ALIAS for "date[from]"                                   |
 | death[date]    | date    | No       | ALIAS for "date[to]"                                     |
 
-##### Documents
+###### Documents
 
 | Name           | Type    | Required | Description                                              |
 |----------------|:-------:|:--------:|----------------------------------------------------------|
@@ -59,7 +58,7 @@ To comply with the [jsonapi](http://jsonapi.org) spec these filters are also ava
 | has_image      | boolean | No       | Whether document has an image                            |
 | image_licences | string  | No       | Licence types for imagery e.g. CC BY-NC-SA               |
 
-### Example
+#### Example
 
 ```js
 GET /search?q=Charles&page[number]=3&page[size]=1 HTTP/1.1
@@ -103,35 +102,35 @@ GET /search?q=Charles&page[number]=3&page[size]=1 HTTP/1.1
 
 **TODO: Define response attributes and relationships for each resource type**
 
-## `GET /search/objects`
+### `GET /search/objects`
 Search restricted to objects in the collections. See `GET /search` for parameters.
 
-## `GET /search/people`
+### `GET /search/people`
 Search restricted to people in the collections. See `GET /search` for parameters.
 
-## `GET /search/documents`
+### `GET /search/documents`
 Search restricted to documents in the collections. See `GET /search` for parameters.
 
-## `GET /objects/{id}/{slug?}`
+### `GET /objects/{id}/{slug?}`
 Get data for the given object ID. Optional (ignored) SEO friendly slug.
 
-## `GET /objects/{id}/relationships/objects`
-## `GET /objects/{id}/relationships/people`
-## `GET /objects/{id}/relationships/documents`
+### `GET /objects/{id}/relationships/objects`
+### `GET /objects/{id}/relationships/people`
+### `GET /objects/{id}/relationships/documents`
 Get related resources for the given object.
 
-## `GET /people/{id}/{slug?}`
+### `GET /people/{id}/{slug?}`
 Get data for the given person ID. Optional (ignored) SEO friendly slug.
 
-## `GET /people/{id}/relationships/objects`
-## `GET /people/{id}/relationships/people`
-## `GET /people/{id}/relationships/documents`
+### `GET /people/{id}/relationships/objects`
+### `GET /people/{id}/relationships/people`
+### `GET /people/{id}/relationships/documents`
 Get related resources for the given person.
 
-## `GET /documents/{id}/{slug?}`
+### `GET /documents/{id}/{slug?}`
 Get data for the given document ID. Optional (ignored) SEO friendly slug.
 
-## `GET /documents/{id}/relationships/objects`
-## `GET /documents/{id}/relationships/people`
-## `GET /documents/{id}/relationships/documents`
+### `GET /documents/{id}/relationships/objects`
+### `GET /documents/{id}/relationships/people`
+### `GET /documents/{id}/relationships/documents`
 Get related resources for the given document.
