@@ -30,6 +30,7 @@ To comply with the [jsonapi](http://jsonapi.org) spec these filters are also ava
 | Name           | Type    | Required | Description                                              |
 |----------------|:-------:|:--------:|----------------------------------------------------------|
 | type           | string  | No       | e.g. Model locomotive                                    |
+| makers         | string  | No       | Name of maker(s)/creator(s)                              |
 | people         | string  | No       | Associated people e.g. Robert Stephenson                 |
 | organisations  | string  | No       | ALIAS for "people" e.g. Liverpool & Manchester Railway   |
 | categories     | string  | No       | e.g. Locomotives and Rolling Stock                       |
@@ -44,17 +45,18 @@ To comply with the [jsonapi](http://jsonapi.org) spec these filters are also ava
 | birth[place]   | string  | No       | Name of place person was born                            |
 | birth[date]    | date    | No       | ALIAS for "date[from]"                                   |
 | death[date]    | date    | No       | ALIAS for "date[to]"                                     |
+| occupation     | string  | No       | Occupation of the person                                 |
 
 ###### Documents
 
 | Name           | Type    | Required | Description                                              |
 |----------------|:-------:|:--------:|----------------------------------------------------------|
 | type           | string  | No       | e.g. Engineering                                         |
+| makers         | string  | No       | Name of maker(s)/creator(s)                              |
 | people         | string  | No       | Associated people e.g. Robert Stephenson                 |
 | organisations  | string  | No       | ALIAS for "people" e.g. Liverpool & Manchester Railway   |
 | archive        | string  | No       | Name of archive                                          |
 | formats        | string  | No       | e.g. bound volume, large format document or photograph   |
-| creator        | string  | No       | Name of creator                                          |
 | image_licences | string  | No       | Licence types for imagery e.g. CC BY-NC-SA               |
 
 #### Example
@@ -137,7 +139,7 @@ Get data for the given resource ID.
 #### Example
 
 ```js
-GET /objects/smgc-object-62287/slide-punch-45-column-round-hole-c-1914 HTTP/1.1
+GET /objects/smgc-objects-62287/slide-punch-45-column-round-hole-c-1914 HTTP/1.1
 ```
 
 ```js
