@@ -37,6 +37,7 @@
 | **Occupation** | occupation        | Yes       | railway engineer / civil engineer     |                            |
 | **Place born** | location        | No       | Willington Quay     |                            |
 | **Date born** | birth.date        | No       | 1981     |                            |
+| **Date died** | death.date        | No       | 1981     |                            |
 | **Organisation** | sub_type  | No       |  'organisation' or 'person' |   `This field is yet to be added to index`                        |
 
 ## Documents/Archives
