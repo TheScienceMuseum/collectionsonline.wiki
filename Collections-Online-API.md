@@ -112,25 +112,64 @@ Search restricted to people in the collections. See `GET /search` for parameters
 Search restricted to documents in the collections. See `GET /search` for parameters.
 
 ### `GET /objects/{id}/{slug?}`
-Get data for the given object ID. Optional (ignored) SEO friendly slug.
+Get data for the given object ID.
+
+#### Path parameters
+
+| Name           | Type    | Required | Description                                              |
+|----------------|:-------:|:--------:|----------------------------------------------------------|
+| id             | string  | Yes      | Object ID                                                |
+| slug           | string  | No       | Optional (ignored) SEO friendly slug                     |
 
 ### `GET /objects/{id}/relationships/objects`
 ### `GET /objects/{id}/relationships/people`
 ### `GET /objects/{id}/relationships/documents`
 Get related resources for the given object.
 
+#### Path parameters
+
+| Name           | Type    | Required | Description                                              |
+|----------------|:-------:|:--------:|----------------------------------------------------------|
+| id             | string  | Yes      | Object ID                                                |
+
 ### `GET /people/{id}/{slug?}`
 Get data for the given person ID. Optional (ignored) SEO friendly slug.
+
+#### Path parameters
+
+| Name           | Type    | Required | Description                                              |
+|----------------|:-------:|:--------:|----------------------------------------------------------|
+| id             | string  | Yes      | Person ID                                                |
+| slug           | string  | No       | Optional (ignored) SEO friendly slug                     |
 
 ### `GET /people/{id}/relationships/objects`
 ### `GET /people/{id}/relationships/people`
 ### `GET /people/{id}/relationships/documents`
 Get related resources for the given person.
 
+#### Path parameters
+
+| Name           | Type    | Required | Description                                              |
+|----------------|:-------:|:--------:|----------------------------------------------------------|
+| id             | string  | Yes      | Person ID                                                |
+
 ### `GET /documents/{id}/{slug?}`
-Get data for the given document ID. Optional (ignored) SEO friendly slug.
+Get data for the given document ID.
+
+#### Path parameters
+
+| Name           | Type    | Required | Description                                              |
+|----------------|:-------:|:--------:|----------------------------------------------------------|
+| id             | string  | Yes      | Document ID                                              |
+| slug           | string  | No       | Optional (ignored) SEO friendly slug                     |
 
 ### `GET /documents/{id}/relationships/objects`
 ### `GET /documents/{id}/relationships/people`
 ### `GET /documents/{id}/relationships/documents`
 Get related resources for the given document.
+
+#### Path parameters
+
+| Name           | Type    | Required | Description                                              |
+|----------------|:-------:|:--------:|----------------------------------------------------------|
+| id             | string  | Yes      | Documents ID                                             |
