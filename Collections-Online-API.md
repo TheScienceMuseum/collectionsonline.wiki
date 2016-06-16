@@ -105,28 +105,22 @@ GET /search?q=Charles&page[number]=3&page[size]=1 HTTP/1.1
 ---
 
 ### `GET /search/objects`
-Search restricted to objects in the collections. See `GET /search` for parameters.
-
----
-
 ### `GET /search/people`
-Search restricted to people in the collections. See `GET /search` for parameters.
-
----
-
 ### `GET /search/documents`
-Search restricted to documents in the collections. See `GET /search` for parameters.
+Search restricted to particular resource type. See [`GET /search`](#get-search) for parameters.
 
 ---
 
 ### `GET /objects/{id}/{slug?}`
-Get data for the given object ID.
+### `GET /people/{id}/{slug?}`
+### `GET /documents/{id}/{slug?}`
+Get data for the given resource ID.
 
 #### Path parameters
 
 | Name           | Type    | Required | Description                                              |
 |----------------|:-------:|:--------:|----------------------------------------------------------|
-| id             | string  | Yes      | Object ID                                                |
+| id             | string  | Yes      | Resource ID                                              |
 | slug           | string  | No       | Optional (ignored) SEO friendly slug                     |
 
 ---
@@ -134,60 +128,16 @@ Get data for the given object ID.
 ### `GET /objects/{id}/relationships/objects`
 ### `GET /objects/{id}/relationships/people`
 ### `GET /objects/{id}/relationships/documents`
-Get related resources for the given object.
+### `GET /people/{id}/relationships/objects`
+### `GET /people/{id}/relationships/people`
+### `GET /people/{id}/relationships/documents`
+### `GET /documents/{id}/relationships/objects`
+### `GET /documents/{id}/relationships/people`
+### `GET /documents/{id}/relationships/documents`
+Get related resources for the given resource ID. Note these are required by the JSONAPI spec but won't be used by the website
 
 #### Path parameters
 
 | Name           | Type    | Required | Description                                              |
 |----------------|:-------:|:--------:|----------------------------------------------------------|
 | id             | string  | Yes      | Object ID                                                |
-
----
-
-### `GET /people/{id}/{slug?}`
-Get data for the given person ID. Optional (ignored) SEO friendly slug.
-
-#### Path parameters
-
-| Name           | Type    | Required | Description                                              |
-|----------------|:-------:|:--------:|----------------------------------------------------------|
-| id             | string  | Yes      | Person ID                                                |
-| slug           | string  | No       | Optional (ignored) SEO friendly slug                     |
-
----
-
-### `GET /people/{id}/relationships/objects`
-### `GET /people/{id}/relationships/people`
-### `GET /people/{id}/relationships/documents`
-Get related resources for the given person.
-
-#### Path parameters
-
-| Name           | Type    | Required | Description                                              |
-|----------------|:-------:|:--------:|----------------------------------------------------------|
-| id             | string  | Yes      | Person ID                                                |
-
----
-
-### `GET /documents/{id}/{slug?}`
-Get data for the given document ID. Optional (ignored) SEO friendly slug.
-
-#### Path parameters
-
-| Name           | Type    | Required | Description                                              |
-|----------------|:-------:|:--------:|----------------------------------------------------------|
-| id             | string  | Yes      | Document ID                                              |
-| slug           | string  | No       | Optional (ignored) SEO friendly slug                     |
-
----
-
-### `GET /documents/{id}/relationships/objects`
-### `GET /documents/{id}/relationships/people`
-### `GET /documents/{id}/relationships/documents`
-Get related resources for the given document.
-
-#### Path parameters
-
-| Name           | Type    | Required | Description                                              |
-|----------------|:-------:|:--------:|----------------------------------------------------------|
-| id             | string  | Yes      | Documents ID                                             |
