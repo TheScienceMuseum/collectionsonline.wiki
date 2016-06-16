@@ -37,7 +37,7 @@
 | **Occupation** | occupation        | Yes       | railway engineer / civil engineer     |                            |
 | **Place born** | location        | No       | Willington Quay     |                            |
 | **Date born** | birth.date        | No       | 1981     |                            |
-| **Organisation** | individual (flag)  | No       |  False   |   `This field is yet to be added to index`                        |
+| **Organisation** | sub_type  | No       |  'organisation' or 'person' |   `This field is yet to be added to index`                        |
 
 ## Documents/Archives
 
