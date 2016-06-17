@@ -55,6 +55,9 @@
 
 ***
 
-* See 1862-5 (Rocket) for example or BAB for Archive document.
-* See smgc-agent-2735 (Robert Stephenson) for example
-* See: BAB/A/001 (The first drawing of the circular arrangement of the new engine) for example http://archives.sciencemuseumgroup.ac.uk/Details/archivescience/110000028
+### Example records
+* Object: 1862-5 (Rocket)
+* Agent: smgc-agent-2735 (Robert Stephenson)
+* Document/Archive (fonds level): BAB (The Babbage Archive)
+* Document/Archive (nested level): BAB/A/001 (The first drawing of the circular arrangement of the new engine)
+http://archives.sciencemuseumgroup.ac.uk/Details/archivescience/110000028
