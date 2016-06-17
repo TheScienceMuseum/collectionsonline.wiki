@@ -20,7 +20,7 @@
 | **Location** | obj | `TBA`    | No | Gallery Name  | Ideally this would use a location code and a mapping file,but now we should just use the human readable name; need to agree which value in index to use |
 |          | doc | n/a             |      |                             |                            |
 |          | agent | n/a           |        |                            |                            |
-| **Type** | obj | terms    | Yes | thesaurus term (various sources) ie. model locomotive or railway model| Need to decide if we use object 'name' or 'terms' (or both?); if object names we need to split on semicolon; in index. Some of the 'Term' values are legacy navigation terms (NRM Nav)|
+| **Type** | obj | terms    | Yes | Thesaurus term (various sources) - for example, model locomotive or railway model| Need to decide if we use object 'name' or 'terms' (or both?); if object names we need to split on semicolon; in index. Some of the 'Term' values are legacy navigation terms (NRM Nav)|
 |          | doc | `missing`             | Yes       |  Engineering         |              |
 |          | agent | n/a             |        |           |              |
 | **Place** | obj | name + obj:terms  | Yes | Manchester  | Need to decide what to do when location isn't suitable for facet (ie. it's too long) |
