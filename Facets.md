@@ -11,7 +11,7 @@
 | **User**     | obj | agents          | Yes | Liverpool & Manchester Railway or Robert Stephenson | Could be an organisation or person (based on 'individual' field) |  
 |          | doc | `missing` |  |  | |
 |          | agent | n/a   |  |  | |
-| **On Display**  | obj | `TBA`      |      | Yes  |   We have a choice of two rules here, longer term one is better (does the location have a public page), but may have to use the other in the short term (location.purpose = 'on display') which despite the name does not always indicate if an object is on display (for reasons to complex to explain here) |
+| **On Display**  | obj | `TBA`      |      | Yes  |   We have a choice of two rules here, longer term one is better (does the location have a public page), but may have to use the other in the short term (location.purpose = 'on display') which despite the name does not always indicate if an object is on public display (for reasons to complex to explain here) |
 |          | doc | n/a             |        |                             |                            |
 |          | agent | n/a           |        |                           |                            |
 | **Museum**  | obj | `missing`    | No     | NRM, SMG, NMeM, MSI  |  Needs to be displayed as full museum name |
