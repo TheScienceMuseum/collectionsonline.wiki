@@ -21,7 +21,7 @@
 |          | doc | n/a             |      |                             |                            |
 |          | agent | n/a           |        |                            |                            |
 | **Type** | obj | terms    | Yes | Thesaurus term (various sources) - for example, model locomotive or railway model| Need to decide if we use object 'name' or 'terms' (or both?); if object names we need to split on semicolon; in index. Some of the 'Term' values are legacy navigation terms (NRM Nav)|
-|          | doc | `missing`             | Yes       |  Engineering         |              |
+|          | doc | `missing`             | Yes       |  Thesaurus term (UKAT) for example 'Engineering' - could clash with object terms (need to evaluate as project progresses)     |              |
 |          | agent | n/a             |        |           |              |
 | **Place** | obj | name + obj:terms  | Yes | Manchester  | Need to decide what to do when location isn't suitable for facet (ie. it's too long) |
 |          | doc | `missing`         | Yes       |           |              |
