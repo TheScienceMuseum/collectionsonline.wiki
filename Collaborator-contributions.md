@@ -15,7 +15,7 @@ The `master` branch is considered "stable", in that tests SHOULD pass and the pr
 
 Pull requests MUST be reviewed by another developer and SHOULD NOT be merged by the developer who opened the pull request.
 
-Titles MUST accurately describe the changes being made to the code base. Descriptions SHOULD contain more detailed information and for UI changes SHOULD also include screenshots of the changed interface to give further context.
+Titles MUST accurately describe the changes being made to the code base. Descriptions SHOULD contain more detailed information and UI changes SHOULD also include screenshots of the changed interface to give further context.
 
 Pull requests MUST reference a project issue and MAY automatically close the issue by prefixing it with the words "fixes" or "resolves".
 
