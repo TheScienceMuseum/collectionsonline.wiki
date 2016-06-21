@@ -23,6 +23,8 @@ Pull requests MUST contain tests for functionality being added unless in excepti
 
 If a feature set is likely to take more than a single day to implement, multiple pull requests SHOULD be submitted to the project to implement a subset of the features to aid ease of reviewing.
 
+If at the end of the day work is not ready to PR and merge then a developer SHOULD open a pull request _anyway_, and assign the "wip" label to it so that reviewers know that it is not ready to review/merge. Developers MUST remove the "wip" label from the PR when it is ready for review.
+
 The developer who opened the pull request MUST make any agreed changes to the code base that arise from a code review. If the PR becomes in conflict with master the developer who opened the pull request SHOULD rebase the branch or MAY merge in changes from master to resolve the conflict.
 
 ## Commit messages
