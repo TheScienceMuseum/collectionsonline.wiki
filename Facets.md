@@ -35,9 +35,9 @@
 | **Label**    | **Doc/Index Field**     | **Multiple**  | **Example**             | **Notes**      |
 |----------|---------------------|-----------|--------------------------------|----------------------------|
 | **Occupation** | occupation        | Yes       | railway engineer / civil engineer     |                            |
-| **Place born** | location        | No       | Willington Quay     |                            |
-| **Date born** | birth.date        | No       | 1981     |                            |
-| **Date died** | death.date        | No       | 1981     |                            |
+| **Place born** | location.name        | No       | Willington Quay     |                            |
+| **Date born** | date_of_birth        | No       | 1981     |                            |
+| **Date died** | date_of_death        | No       | 1981     |                            |
 | **Organisation** | sub_type  | No       |  'organisation' or 'person' |                           |
 
 ## Documents/Archives
