@@ -17,10 +17,10 @@
 | **On Display**  | obj | `TBA`      |      | Yes  |   On display if last location links to a public facility (also need the gallery name, spit out into "Museum, Gallery") |
 |          | doc | n/a             |        |                             |                            |
 |          | agent | n/a           |        |                           |                            |
-| **Museum**  | obj | `missing`    | No     | NRM, SMG, NMeM, MSI  |  Needs to be displayed as full museum name |
+| **Museum**  | obj | `missing`    | No     | NRM, SMG, NMeM, MSI  |  This will come from Location->Facility.site |
 |          | doc | n/a             |       |                            |                            |
 |          | agent | n/a           |        |                            |                            |
-| **Location** | obj | `TBA`    | No | Gallery Name  | Ideally this would use a location code and a mapping file,but now we should just use the human readable name; need to agree which value in index to use |
+| **Location** | obj | `TBA`    | No | Gallery Name  | This will come from Location->Facility.room |
 |          | doc | n/a             |      |                             |                            |
 |          | agent | n/a           |        |                            |                            |
 | **Type** | obj | terms    | Yes | Thesaurus term (various sources) - for example, model locomotive or railway model| Need to decide if we use object 'name' or 'terms' (or both?); if object names we need to split on semicolon; in index. Some of the 'Term' values are legacy navigation terms (NRM Nav)|
