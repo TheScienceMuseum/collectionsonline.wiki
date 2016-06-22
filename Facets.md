@@ -5,7 +5,7 @@
 | **Category** | obj | categories  | Yes      | Locomotives and Rolling Stock  |            |
 |          | doc | n/a             |        |                           |                            |
 |          | agent | n/a           |        |                            |                            |
-| **Maker** | obj | lifecycle.creation.maker  | Yes      | George Stephenson  |            |
+| **Maker** | obj | lifecycle creation.maker  | Yes      | George Stephenson  |            |
 |          | doc | `missing` (creator)         |                                  |                            
 |          | agent | n/a           |        |                            |                            |
 | **Date**     | obj | creation.date   | No | 1829                       | This facet is a to/from filter |                      
