@@ -36,8 +36,8 @@
 |----------|---------------------|-----------|--------------------------------|----------------------------|
 | **Occupation** | occupation        | Yes       | railway engineer / civil engineer     |                            |
 | **Place born** | location.name        | No       | Willington Quay     |                            |
-| **Date born** | date_of_birth        | No       | 1981     |                            |
-| **Date died** | date_of_death        | No       | 1981     |                            |
+| **Date born** | lifecycle.birth        | No       | 1981     |                            |
+| **Date died** | lifecycle.death      | No       | 1981     |                            |
 | **Organisation** | sub_type  | No       |  'organisation' or 'person' |                           |
 
 ## Documents/Archives
