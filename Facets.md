@@ -5,10 +5,13 @@
 | **Category** | obj | categories  | Yes      | Locomotives and Rolling Stock  |            |
 |          | doc | n/a             |        |                           |                            |
 |          | agent | n/a           |        |                            |                            |
+| **Maker** | obj | lifecycle.creation.maker  | Yes      | George Stephenson  |            |
+|          | doc | n/a             |        |                           |                            |
+|          | agent | n/a           |        |                            |                            |
 | **Date**     | obj | creation.date   | No | 1829                       | This facet is a to/from filter |                      
 |          | doc | `missing`       | Yes | 1829                           |                            |
 |          | agent | birth.date / death.date | to - from | 1829                        |                            |
-| **User**     | obj | agents          | Yes | Liverpool & Manchester Railway or Robert Stephenson | Could be an organisation or person (based on 'individual' field) |  
+| **User**     | obj | lifecycle.creation.agents        | Yes | Liverpool & Manchester Railway or Robert Stephenson | Could be an organisation or person (based on 'individual' field) |  
 |          | doc | `missing` |  |  | |
 |          | agent | n/a   |  |  | |
 | **On Display**  | obj | `TBA`      |      | Yes  |   We have a choice of two rules here, longer term one is better (does the location have a public page). But we may have to use the other in the short term (location.purpose = 'on display') which despite the name does not always indicate if an object is on public display (for reasons too complex to explain here) |
