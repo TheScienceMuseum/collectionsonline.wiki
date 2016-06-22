@@ -27,7 +27,7 @@ These are the fields to be pulled though onto the SERPS page. [`field`] denotes 
 ### People (or Orgs)
 * **Image**: 384px wide [`???`]
 * **Name**: Charles Babbage [`name`, `summary_title`]
-* **Occupation**: ['occupation'] ie. "occupation": "mathematician; computer pioneer",
-* **Date**: 1890 - 1910 ['life_dates']
+* **Occupation**: [`occupation`] ie. "occupation": "mathematician; computer pioneer",
+* **Date**: 1890 - 1910 [`life_dates`]
 * **Icons**: person icon
-* **Graph text (if no image) ['description:type=brief biography'] (this is the short 1 line biog.)
+* **Graph text (if no image) [`description:type=brief biography`] (this is the short 1 line biog.)
