@@ -4,7 +4,7 @@ These are the fields to be pulled though onto the SERPS page.
 * **Image**: 320x240px (4x3 aspect entropy crop) (naturally 272x204px on large screens)
 * **Title**: Stephenson's Rocket
 * **Category**: Locomotive and rolling stock (category field)
-* **ObjectName**: Steam locomotive (object name or term)
+* ~~~**ObjectName**: Steam locomotive (object name or term)~~~
 * **Date**: 1890 (or 1890 - 1910)
 * **Icons**: object icon + on display (if on display)
 * **Graph text (if no image)**: description field
