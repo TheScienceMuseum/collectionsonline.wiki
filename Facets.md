@@ -6,7 +6,7 @@
 |          | doc | n/a             |        |                           |                            |
 |          | agent | n/a           |        |                            |                            |
 | **Maker** | obj | lifecycle.creation.maker  | Yes      | George Stephenson  |            |
-|          | doc | `missing`            |        |                           |                            |
+|          | doc | `missing` (creator)         |        |                           |                            |
 |          | agent | n/a           |        |                            |                            |
 | **Date**     | obj | creation.date   | No | 1829                       | This facet is a to/from filter |                      
 |          | doc | `missing`       | Yes | 1829                           |                            |
