@@ -14,19 +14,16 @@
 | **User**     | obj | lifecycle.creation.agents        | Yes | Liverpool & Manchester Railway or Robert Stephenson | Could be an organisation or person (based on 'individual' field) |  
 |          | doc | `missing` |  |  | |
 |          | agent | n/a   |  |  | |
-| **On Display**  | obj | `TBA`      |      | Yes  |   On display if last location links to a public facility (also need the gallery name, spit out into "Museum, Gallery") |
-|          | doc | n/a             |        |                             |                            |
-|          | agent | n/a           |        |                           |                            |
-| **Museum**  | obj | `missing`    | No     | NRM, SMG, NMeM, MSI  |  This will come from Location->Facility.site |
+| **On Display** (AKA Museum)| obj | `missing`    | No     | NRM, SMG, NMeM, MSI displayed as 'National Railway Museum', 'Science Museum', 'National Media Museum' and 'Museum of Science and Industry' with an additional 'All' checkbox / values OR'd |  This value will come from object.location.facility.site (or similar) |
 |          | doc | n/a             |       |                            |                            |
 |          | agent | n/a           |        |                            |                            |
 | **Location** | obj | `TBA`    | No | Gallery Name  | This will come from Location->Facility.room |
 |          | doc | n/a             |      |                             |                            |
 |          | agent | n/a           |        |                            |                            |
-| **Type** | obj | terms    | Yes | Thesaurus term (various sources) - for example, model locomotive or railway model| Need to decide if we use object 'name' or 'terms' (or both?); if object names we need to split on semicolon; in index. Some of the 'Term' values are legacy navigation terms (NRM Nav)|
+| **Type** | obj | object.name    | Yes | Thesaurus term (various sources) - for example, model locomotive or railway model| Need to decide if we use object 'name' or 'terms' (or both?) [we'll use object.name for now]; if object names we need to split on semicolon; in index. Some of the 'Term' values are legacy navigation terms (NRM Nav)|
 |          | doc | `missing`             | Yes       |  Thesaurus term (UKAT) for example 'Engineering' - could clash with object terms above (need to re-evaluate as project progresses)     |              |
 |          | agent | n/a             |        |           |              |
-| **Place** | obj | name + obj:terms  | Yes | Manchester  | Need to decide what to do when location isn't suitable for facet (ie. it's too long) |
+| **Place** | obj | lifecycle.created.places  | Yes | Manchester  | Need to decide what to do when location isn't suitable for facet (ie. it's too long) |
 |          | doc | `missing`         | Yes       |           |              |
 |          | agent | n/a             |        |           |              |
 | **Image Licence**  | obj | `missing`          | Yes       | CC BY-NC-SA  / Commercial    | There could be multiple images assigned to a record each with differing licence terms                           |
