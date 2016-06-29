@@ -91,7 +91,15 @@ GET /search?q=Charles&page[number]=3&page[size]=1 HTTP/1.1
   ],
   "meta": {
     "total_pages": 8,
-    "filters": {
+    "count": {
+      "type": {
+        "all": 34,
+        "people": 5,
+        "objects": 28,
+        "documents": 1
+      }
+    },
+     "filters": {
       "birth[place]": [
         {
           "value": "London",
