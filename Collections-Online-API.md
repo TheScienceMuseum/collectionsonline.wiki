@@ -93,9 +93,9 @@ GET /search?q=Charles&page[number]=3&page[size]=1 HTTP/1.1
     "total_pages": 8,
     "count": {
       "type": {
-        "all": 34,
+        "all": 8,
         "people": 5,
-        "objects": 28,
+        "objects": 2,
         "documents": 1
       }
     },
