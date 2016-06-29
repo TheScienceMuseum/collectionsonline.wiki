@@ -1,0 +1,1 @@
+This list is an attempt to answer some questions about the architecture of the project and some technical details of the code.
