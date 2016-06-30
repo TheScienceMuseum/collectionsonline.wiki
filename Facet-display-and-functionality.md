@@ -27,13 +27,13 @@ _​[2] Images, should list the following values_
 _[1] there should just be one date selector (to-from) that matches if either the born or died date falls within it's range, ie. was this person or company active between these two dates_
  
 ## DOCUMENTS
-Archive _(name)_ [1]
-Format
-Date
-Creator
-Type
-Place
-Organisation
-Images (i.e. as above re. Non-Commercial / Commercial mapping to records with CC licensed image)
+* Archive _('fonds' name)_ [1]
+* Format
+* Date
+* Creator
+* Type
+* Place
+* Organisation
+* Images (i.e. as above re. Non-Commercial / Commercial mapping to records with CC licensed image)
  
 _[1] Archive - I suspect these will be unusable due to length, but be interesting to see for testing._
