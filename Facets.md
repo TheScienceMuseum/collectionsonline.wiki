@@ -36,8 +36,8 @@
 |----------|---------------------|-----------|--------------------------------|----------------------------|
 | **Occupation** | occupation        | Yes       | railway engineer / civil engineer     |                            |
 | **Place born** | location.name        | No       | Willington Quay     |                            |
-| **Date born** | lifecycle.birth        | No       | 1981     |                            |
-| **Date died** | lifecycle.death      | No       | 1981     |                            |
+| **Date born** | lifecycle.birth        | No       | 1981     |                            | The date-range facet should match if either the born or died date falls within it's values (ie. was the person or company active better the two selected dates)
+| **Date died** | lifecycle.death      | No       | 1981     |                            | See above, the facet to-from should match if the person/company was alive/active during the selected range.
 | **Organisation** | sub_type  | No       |  'organisation' or 'person' |                           |
 
 ## Documents/Archives
