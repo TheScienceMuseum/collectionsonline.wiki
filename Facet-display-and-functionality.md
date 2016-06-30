@@ -16,7 +16,7 @@
 * On display (i.e. museum location) [1]
 * Object type
 * Place
-* Images [Commercial : Non-Commercial] (this filter/facet should allow users to restrict the result set to a) records with a CC licensed image ie. non-commercial or b) those with an image, but that isn't CC licensed ie. commercial) [2]
+* Images [Commercial : Non-Commercial] [2]
 * User _(note: it is likely that this will be dropped for launch; but for testing it would be useful to have)_
   
 _​[1] On Display, should list the following values_
@@ -25,7 +25,7 @@ _​[1] On Display, should list the following values_
 > * [ ] National Media Museum
 > * [ ] Museum Science & Industry
 
-_​[2] Images, should list the following values_
+_​[2] Images, this filter/facet should allow users to restrict the result set to a) records with a CC licensed image ie. non-commercial or b) those with an image, but that isn't CC licensed ie. commercial should list the following values_
 > * [ ] Commercial
 > * [ ] Non-Commercial
 
@@ -48,6 +48,5 @@ _[1] there should just be one date selector (to-from) that matches if either the
 * Images (i.e. as above re. Non-Commercial / Commercial mapping to records with CC licensed image)
  
 _[1] Archive - I suspect these will be unusable due to length, but be interesting to see for testing._
-
 
 
