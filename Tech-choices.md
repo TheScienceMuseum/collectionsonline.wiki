@@ -4,7 +4,7 @@
     * **Hapi** (http://hapijs.com/)
     * **Handlebars** (http://handlebarsjs.com/)
     * **jsonapi** (http://jsonapi.org/)
-    * **Node.js 6** (https://nodejs.org/en/)
+    * **Node.js 4.x** (https://nodejs.org/en/)
 * Frontend:
     * **page.js** (https://visionmedia.github.io/page.js/)
     * **jquery** (https://jquery.com/)
@@ -13,6 +13,7 @@
     * **tape** (https://github.com/substack/tape)
     * **codecov** (https://codecov.io/)
     * **nightwatch** (http://nightwatchjs.org/)
+    * **http://saucelabs.com
     * **security** (https://nodesecurity.io)
     * **browserify** (http://browserify.org/)
     * **uglifyjs** (https://github.com/mishoo/UglifyJS)
