@@ -25,7 +25,7 @@ _​[1] On Display, should list the following values_
 > * [ ] National Media Museum
 > * [ ] Museum Science & Industry
 
-_​[2] Images, this filter/facet should allow users to restrict the result set to a) records with a CC licensed image ie. non-commercial or b) those with an image, but that isn't CC licensed ie. commercial should list the following values_
+_​[2] Images, this filter/facet should allow users to restrict the result set to a)results with a CC licensed image ie. non-commercial or b) those results with an image, but that isn't CC licensed ie. commercial_
 > * [ ] Commercial
 > * [ ] Non-Commercial
 
