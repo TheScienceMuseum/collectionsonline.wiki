@@ -8,11 +8,11 @@
 * Images [Commercial : Non-Commercial] (this filter/facet should allow users to restrict the result set to a) records with a CC licensed image ie. non-commercial or b) those with an image, but that isn't CC licensed ie. commercial)
 * User _(note: it is likely that this will be dropped for launch; but for testing it would be useful to have)_
   
-> ​[1] On Display, should list the following values
-> [ ] Science Museum
-> [ ] National Railway Museum
-> [ ] National Media Museum
-> [ ] Museum Science & Industry
+_​[1] On Display, should list the following values_
+> * [ ] Science Museum
+> * [ ] National Railway Museum
+> * [ ] National Media Museum
+> * [ ] Museum Science & Industry
 
 ## PEOPLE FACETS
 * Occupation
@@ -23,7 +23,7 @@
 _[1] there should just be one date selector (to-from) that matches if either the born or died date falls within it's range, ie. was this person or company active between these two dates_
  
 ## DOCUMENTS
-Archive _(name)_ [2]
+Archive _(name)_ [1]
 Format
 Date
 Creator
@@ -32,4 +32,4 @@ Place
 Organisation
 Images (i.e. as above re. Non-Commercial / Commercial mapping to records with CC licensed image)
  
-_[2] Archive - I suspect these will be unusable due to length, but be interesting to see for testing._
+_[1] Archive - I suspect these will be unusable due to length, but be interesting to see for testing._
