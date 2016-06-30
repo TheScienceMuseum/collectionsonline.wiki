@@ -31,7 +31,7 @@ _​[2] Images, should list the following values_
 
 ### PEOPLE FACETS
 * Occupation
-* Date (born / died)[1]
+* Date (born / died) [1]
 * Place born
 * Organisation / Person
  
