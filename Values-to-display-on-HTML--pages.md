@@ -42,9 +42,9 @@ Accession No. #1976-7000
 
 Note: category, materials, terms, taxonomy terms, makers, locations, places etc. should all be linkable (back to the search resulst page wi the relevent fiter set)
 
-1) Makers (top of page)
+### Makers (top of page)
 
-We should list all of these at the top of the page on seperate lines, prefixed by their relationship/role. 
+These should be listed at the top of the page on seperate lines, prefixed by their relationship/role. 
 (prior to launch we will need to supress all but a defined/limited set of relationships (maker, designer, inventor etc; which will be supplied), but for now it would be useful to allow testers to see all the values)
 
 ``````
@@ -74,7 +74,8 @@ We should list all of these at the top of the page on seperate lines, prefixed b
     "summary_title": "London, Midland & Scottish Railway"
 }],
 ``````
-2) CREDIT (tombstone block)
+
+### CREDIT (tombstone block)
 
 credit_line
 
@@ -86,11 +87,11 @@ credit_line
 
 ``````
 
-3) MEASUREMENTS (tombstone block)
+### MEASUREMENTS (tombstone block)
 
 component.measurements[].display
 
-Need to display multiple measurements on seperate lines ie.
+Multiple measurements should be displayed on seperate lines
 
 length over buffers: 22511 mm,
 driving wheel diameter: 2057 mm
@@ -128,7 +129,7 @@ driving wheel diameter: 2057 mm
     }
 ``````
 
-4) Type (tombstone block)
+### Type (tombstone block)
 
 ``````
 "name": [
@@ -140,13 +141,13 @@ driving wheel diameter: 2057 mm
 ]
 ``````
 
-5) Taxonomy (tombstone block)
+### Taxonomy (tombstone block)
 
 In addition to the above name.value (which is a free text field) an object can have multiple 'terms' associated with it. 
 
-The plan is to de-normalise the index so that the parent/broader terms for each individual term is stored on the object document itself. Once that index work is complete we should then be able to construct a hierarchy for each term (which we will display side by side; three wide).
+These will be de-normalise in the index so that the parent/broader terms for each individual term is stored on the object document itself. Once that index work is complete, a hierarchy for each term can be constructed directly from the object page. The taxonomies will be displayed side by side; up to three wide.
 
-However, in the interim can we just display a comma seperated list of 'terms' where the value is equal to "Object Name". 
+Until the above work is complete, we should simple display a comma seperated list of 'terms' where the value is equal to "Object Name" in a style similar to the other 'tombstone' fields.
 
 
 ``````
@@ -182,4 +183,3 @@ However, in the interim can we just display a comma seperated list of 'terms' wh
         "summary_title": "Photography"
       },
 ``````
-
