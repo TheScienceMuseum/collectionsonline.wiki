@@ -36,11 +36,12 @@ These are the fields to be pulled though onto the SERPS page. [`field`] denotes 
 
 ## Object page
 
-Duchess of Hamilton
-Accession No. #1976-7000
-/objects/smgc-objects-205752
+> Example record
+> Duchess of Hamilton
+> Accession No. #1976-7000
+> /objects/smgc-objects-205752
 
-Note: category, materials, terms, taxonomy terms, makers, locations, places etc. should all be linkable (back to the search resulst page wi the relevent fiter set)
+_Note: category, materials, terms, taxonomy terms, makers, locations, places etc. should all be linkable (back to the search results page with the relevent fiter set)_
 
 ### Makers (top of page)
 
@@ -93,8 +94,8 @@ component.measurements[].display
 
 Multiple measurements should be displayed on seperate lines
 
-length over buffers: 22511 mm,
-driving wheel diameter: 2057 mm
+> length over buffers: 22511 mm,
+> driving wheel diameter: 2057 mm
 
 ``````
     "component": [{
