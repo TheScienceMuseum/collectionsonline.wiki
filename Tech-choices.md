@@ -13,7 +13,7 @@
     * **tape** (https://github.com/substack/tape)
     * **codecov** (https://codecov.io/)
     * **nightwatch** (http://nightwatchjs.org/)
-    * **http://saucelabs.com
+    * **saucelabs** http://saucelabs.com
     * **security** (https://nodesecurity.io)
     * **browserify** (http://browserify.org/)
     * **uglifyjs** (https://github.com/mishoo/UglifyJS)
