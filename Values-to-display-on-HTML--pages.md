@@ -191,18 +191,20 @@ Until the above work is complete, we should simple display a comma seperated lis
 * `biography` _(short biog)_
 * `note ` _(full biog)_
 
-**Person variant** (`"type.sub_type": "person"`)
+### Person variant
 
-**Top of page / facts**
+`"type.sub_type": "person"`
+
 * `name.value` `lifecycle.birth.date` `lifecycle.birth.date` (name normalised/reversed on comma, date in smaller font)
 * OCCUPATION: `occupation` _(split on semicolon)_
 * BORN IN: `lifecycle.birth.location`
 
 ![People header](https://cloud.githubusercontent.com/assets/91365/16521823/6b9a8d68-3f91-11e6-8cb9-c2903838a08f.png)
 
-**Organisation variant** (`"type.sub_type": "organisation"`)
+### Organisation variant
 
-**Top of page / facts**
+`"type.sub_type": "organisation"`
+
 * `name.value` `lifecycle.birth.date` `lifecycle.birth.date` (name normalised/reversed on comma, date in smaller font)
 * INDUSTRY: `occupation` _(split on semicolon)_ (`???`)
 * LOCATED: `lifecycle.birth.location` (`???`)
