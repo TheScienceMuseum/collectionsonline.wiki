@@ -32,7 +32,7 @@ These are the fields to be pulled though onto the SERPS page. [`field`] denotes 
 * **Occupation**: [`occupation`] ie. "occupation": "mathematician; computer pioneer",
 * **Date**: 1890 - 1910 [`lifecycle.birth.date`] - [`lifecycle.death.date`]
 * **Icons**: person icon
-* **Graph text (if no image) [`description:type=brief biography`] (this is the short 1 line biog.)
+* **Graph text** (if no image): [`description:type=brief biography`] (this is the short 1 line biog.)
 
 ## Object page
 
