@@ -15,7 +15,7 @@ These are the fields to be pulled though onto the SERPS page. [`field`] denotes 
 * **Image**: 320x240px (4x3 aspect entropy crop) (naturally 272x204px on large screens) [`???`]
 * **Title**: The Charles Babbage Papers [`title`]
 * **Date**: 1890 - 1910 [`???`]
-~~* **Icons**: archive folder icon~~
+* ~~**Icons**: archive folder icon~~
 * **Graph text (if no image)**: extent field [`???`]
 
 ### Archive (document)
@@ -23,7 +23,7 @@ These are the fields to be pulled though onto the SERPS page. [`field`] denotes 
 * **Title**: End view of inning printing paper (may need to truncate) [`title`]
 * **Archive Name**: The Charles Babbage Papers (may need to drop this one?) [`fonds.summary_title`]
 * **Date**: 1890 - 1910 [`???`]
-~~* **Icons**: archive document icon~~
+* ~~**Icons**: archive document icon~~
 * **Graph text (if no image)**: extent field [`???`]
 
 ### People (or Orgs)
