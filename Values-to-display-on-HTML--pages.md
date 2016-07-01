@@ -210,3 +210,19 @@ Until the above work is complete, we should simple display a comma seperated lis
 * LOCATED: `lifecycle.birth.location` (`???`)
 
 ![Organisation header](https://cloud.githubusercontent.com/assets/91365/16522460/d352bc6a-3f95-11e6-8832-e0b972eae9dd.png)
+
+### Related people
+
+These should all be displayed in a related links block.
+
+![Related people](https://cloud.githubusercontent.com/assets/91365/16522582/a8818c22-3f96-11e6-95e2-702aad97d378.png)
+
+### Related objects and documents
+
+The person page should display (up to) two rows of related results for both object and documents (two rows each type). 
+
+These should be constrained to rows/multiples of 6, to eliminate 'orphans' _(ie. 6 and 12 is good, 9 should be trimmed back to 6 and 14 trimmed back to 12)._
+
+Each block should have a more link that takes the user back to the search result page with a filter for that person and the object or document filter selected (as appropriate).
+ 
+![Related object and documents](https://cloud.githubusercontent.com/assets/91365/16523001/f6a56728-3f98-11e6-9280-a09c93726a01.png)
