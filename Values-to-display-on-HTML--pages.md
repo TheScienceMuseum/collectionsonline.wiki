@@ -215,6 +215,7 @@ Until the above work is complete, we should simple display a comma seperated lis
 
 These should all be displayed in a related links block on the RHS
 
+For now list all the relationships, but open a new issue with a screenshot (once finished) as we will want to restrict the list of relationships we explicitly label (ie. we won't show (relationship) as that is the default; expect we'll want to constrain it to a set of 'known' relationship labels TBA).
 
 ### Related objects and documents (on people template)
 
