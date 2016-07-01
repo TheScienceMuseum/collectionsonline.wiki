@@ -213,9 +213,8 @@ Until the above work is complete, we should simple display a comma seperated lis
 
 ### Related people
 
-These should all be displayed in a related links block.
+These should all be displayed in a related links block on the RHS
 
-![Related people](https://cloud.githubusercontent.com/assets/91365/16522582/a8818c22-3f96-11e6-95e2-702aad97d378.png)
 
 ### Related objects and documents
 
@@ -225,4 +224,3 @@ These should be constrained to rows/multiples of 6, to eliminate 'orphans' _(ie.
 
 Each block should have a more link that takes the user back to the search result page with a filter for that person and the object or document filter selected (as appropriate).
  
-![Related object and documents](https://cloud.githubusercontent.com/assets/91365/16523001/f6a56728-3f98-11e6-9280-a09c93726a01.png)
