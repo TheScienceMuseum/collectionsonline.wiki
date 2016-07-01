@@ -211,12 +211,12 @@ Until the above work is complete, we should simple display a comma seperated lis
 
 ![Organisation header](https://cloud.githubusercontent.com/assets/91365/16522460/d352bc6a-3f95-11e6-8832-e0b972eae9dd.png)
 
-### Related people
+### Related people (on people template)
 
 These should all be displayed in a related links block on the RHS
 
 
-### Related objects and documents
+### Related objects and documents (on people template)
 
 The person page should display (up to) two rows of related results for both object and documents (two rows each type). 
 
