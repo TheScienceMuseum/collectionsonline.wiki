@@ -8,6 +8,8 @@
 
 here the url /search/:type will execute in order the load render and listeners callbacks.
 
+**Even when the page is loaded normally (without any ajax request) page.js will try to match the url and call the callback link to the route. This will send this time another ajax request**
+
 ## Search route ([clien/routes/search.js](https://github.com/TheScienceMuseum/collectionsonline/blob/master/client/routes/search.js))
 
 ```
