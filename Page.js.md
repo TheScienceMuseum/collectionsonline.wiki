@@ -19,4 +19,8 @@ The :type parameter match people, objects or documents
 
 ### Load
 
+### Render
+
+### Listeners
+
 
