@@ -24,7 +24,7 @@ The file lib/query-params build the object representing a search request. Most o
 }
 ```
 
-** At this stage the value of an api request containing escaped comma are still escaped:**
+** At this stage the value of an api request containing escaped comma are still escaped: **
 ```
 {
   filter: {
@@ -34,3 +34,5 @@ The file lib/query-params build the object representing a search request. Most o
   }
 }
 ```
+
+Once the queryParams object is created the lib.search.js function is called to create the elasticsearch request (see aggregation and search section). The result of the search is then transform into a json response object.
