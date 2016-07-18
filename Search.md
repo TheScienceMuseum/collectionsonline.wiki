@@ -23,3 +23,14 @@ The file lib/query-params build the object representing a search request. Most o
  }
 }
 ```
+
+** At this stage the value of an api request containing escaped comma are still escaped:**
+```
+{
+  filter: {
+    people: {
+      birthPlace: ['Greater London\\, England\\, United Kingdom']
+  }
+  }
+}
+```
