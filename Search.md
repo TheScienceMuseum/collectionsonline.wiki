@@ -6,4 +6,20 @@ After differentiating the requests Joi is validating the query parameters values
 
 # queryParams object
 
-The file lib/query-params build the object representing a search request. Most of the properties of the object represent the filters. All the filter values are represented by an array. 
+The file lib/query-params build the object representing a search request. Most of the properties of the object represent the filters. All the filter values are represented by an array. The queryParam object has the following structure:
+
+```
+{
+  query: // the query parameters of the search request
+  q: // the value search for
+  pageNumber: // the current page
+  pageSize: // 50 or 100 results displayed
+  type: // all, people, objects or documents
+  filter: {
+    all: {} // the all filter values
+    people: {} // the people filter values
+    objects: {} // the objects filter values
+    documents: {} // the documents filter values
+ }
+}
+```
