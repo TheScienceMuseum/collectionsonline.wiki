@@ -1,0 +1,9 @@
+# texthtml vs application/vnd.api+json requests
+
+The file routes/search.js is the first entry point to manage a /search url request. The role of this file is to differentiate between a request coming from a user browser (Accept header is equal to "text/html") or a api request (Accept header is equal to "application/vnd.api+json"). The plugin hapi-negotiator is used to differentiate these two kind of requests.
+
+After differentiating the requests Joi is validating the query parameters values (see the validation section). If everything is ok an object representing the request of the user is created
+
+# queryParams object
+
+The file lib/query-params build the object representing a search request. Most of the properties of the object represent the filters. All the filter values are represented by an array. 
