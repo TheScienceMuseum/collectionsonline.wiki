@@ -23,16 +23,17 @@ The file lib/query-params build the object representing a search request. Most o
  }
 }
 ```
-
-** At this stage the value of an api request containing escaped comma are still escaped: **
+filter exemple:
 ```
 {
   filter: {
     people: {
-      birthPlace: ['Greater London\\, England\\, United Kingdom']
+      birthPlace: ['Greater London, England, United Kingdom'],
+      birthDate: Wed Jan 01 1800 00:00:00 GMT+0000 (GMT)
   }
   }
 }
 ```
+Note that only the properties date are not included in an array.
 
 Once the queryParams object is created the lib.search.js function is called to create the elasticsearch request (see aggregation and search section). The result of the search is then transform into a json response object.
