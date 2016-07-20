@@ -6,6 +6,27 @@ The pagination is displayed by the partial [search/pagination.html](https://gith
 
 ```
 {
-
+    totalPages: 
+    pageNumber: // from 1
+    isFirst: 
+    isLast: 
+    isPageSize50: 
+    isPageSize100:
+    links: {
+      self
+      first
+      last
+      prev
+      next
+    }
 }
 ```
+
+- createPagination(queryParams, results, rootUrl)
+  - initialise pageNumber (index from 0) and pageSize from queryParams properties
+  - intialise page variable by calling Pagination.page
+- Pagination.page(currentPageNumber, totalPages, opts)
+  - currentPageNumber is pageNumber
+  - totalPages is results.meta.total_pages
+  - opts is an object with one property, createPageLink which is a function
+  
