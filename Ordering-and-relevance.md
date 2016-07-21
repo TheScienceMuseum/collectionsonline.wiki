@@ -1,6 +1,6 @@
-====== Search order and relevance ======
+# Search order and relevance
 
-==== Relevance ====
+## Relevance
  
 Matches in the following should have a significant effect on relevance.
 
@@ -31,23 +31,23 @@ People / Organisation are boosted by:
   * Includes birth date
   * Includes death date
  
-==== Archives ====
+## Archives 
 
 As a first pass, these should have a slightly lower ranking then objects on the 'all tab' (e.g. see for example the current “analytical engine” results)
 
 This is very much a work in progress/first pass, feel free to add suggestions.
 
-==== Recall vs Precision ====
+## Recall vs Precision 
 
   NB: The current number of results returned trails off to irrelevance, we should look at how to contain this to relevant results.
 
-==== Autocomplete ====
+## Autocomplete 
 
 * Titles (object and archive names)
 * People (names)
 * Categories
 
-==== Synonyms ====
+## Synonyms
 
 Need to expand this section and choose of technical solution, but basically "Train" should return "Locomotives". This ideally should live in config files in order to be easily maintainable.
  
