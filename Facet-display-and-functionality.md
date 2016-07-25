@@ -52,3 +52,65 @@ _[1] there should just be one date selector (to-from) that matches if either the
 * Images (i.e. as above re. Non-Commercial / Commercial mapping to records with CC licensed image)
  
 _[1] Archive - I suspect these will be unusable due to length, but be interesting to see for testing._
+
+## Building the facets
+
+### Filter query (multi match filter on base.type)
+The facets are build based on a search of a user. The search use a multi_match query and a filter based on the type of the documents : 'agent', 'archive', 'object'.
+
+### Post filter
+
+Depending on which category is selected the results are filtered by type (agent, archive or object) by using a post filter query. The post filter query filter the list of results without breaking the aggregations. This allow us to keep the right count of result per category.
+
+### Aggregation
+
+Most of the aggregations used are filtered aggregation: The list of results is filtered before creating the aggregation.
+
+#### Total per category
+
+All the aggregations which belong to total per category are first filter by type. Only the results with the type agent, archive or object are kept:
+
+```
+    filter: {
+      bool: {
+        must: filters.type
+      }
+    },
+    aggs: {...}
+```
+
+where filters.type is ```[{terms: {'type.base': ['agent', 'archive', 'object']}}]```
+
+##### All total
+
+```
+aggs: {
+  all_total: {
+    terms: {field: 'type.base'}
+  }
+}
+```
+
+This aggregation is a terms aggregation, it will create a buckets property containing the number of document per type
+
+### Type aggregation
+
+The example describe how the aggregation is build for the people type but it is the same logic for the other types
+```
+people: {
+	filter: {
+	  bool: {
+	    must: filters.people.concat([{term: { 'type.base': 'agent' }}])
+	  }
+	},
+	aggs: {
+	  people_total: {
+	    value_count: {field: 'admin.id'}
+	  }
+	}
+}
+```
+
+The people aggregation is first filtered by the selected filters on people and by the type agent. Then the value_count aggregation people_total just return the number of documents after the filter is applied
+
+
