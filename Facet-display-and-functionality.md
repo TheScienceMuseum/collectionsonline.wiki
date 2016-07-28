@@ -113,4 +113,9 @@ people: {
 
 The people aggregation is first filtered by the selected filters on people and by the type agent. Then the value_count aggregation people_total just return the number of documents after the filter is applied
 
+### Clear filters
 
+Users have the possibility to reset the filters of each facets. The clear facets links are just links of the current url and query parameters but with the facet query parameter excluded from the url:
+- 1 collect all the name of the facets of the current page ("filter[occupation]", "filter[type]"...)
+- 2 for each of the facets name create a url based on the current on but which doesn't have anymore the query parameter of the facet
+- 3 for each facet display the right link with handlebars
