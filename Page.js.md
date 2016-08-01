@@ -8,7 +8,12 @@
 
 here the url /search/:type will execute in order the load render and listeners callbacks.
 
+## Initial Render
+
 **Even when the page is loaded normally (without any ajax request) page.js will try to match the url and call the callback link of the route. This will send this time another ajax request**
+
+The variable [ctx.isIntialRender](https://github.com/TheScienceMuseum/collectionsonline/blob/master/client/middleware/initial-render.js) determine if a page has been loaded for the first time or not. This allow to trigger the ajax requests only when a page has already been loaded and solve the problem of request a page twice, on a normal loading and when page.js recognise the route.
+
 
 ## Search route ([clien/routes/search.js](https://github.com/TheScienceMuseum/collectionsonline/blob/master/client/routes/search.js))
 
