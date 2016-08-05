@@ -1,8 +1,12 @@
 ### Archive identifier ie. BAB/A/001
 
-string replace analyser - replace slash with space/nothing, so people can search for BABA001 or BAB A 001.
+String replace analyser - replace slash with space/nothing, so people can search for BABA001 or BAB A 001.
 
 Number analyser? Get rid of leading zeros
+
+### Accession Number
+
+Same as above but replacing dashes
 
 ### Maker
 
