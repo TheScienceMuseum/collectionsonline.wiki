@@ -16,6 +16,6 @@ Needs to be normalised and/or analysed, so people can search for items made by '
 
 Get rid of possessives. A search for 'Stephenson Rocket' should return Stephenson's Rocket. 
 
-### Descriptions
+### Descriptions: (options.option1)
 
 Should be analyzed with standard English analyzer
