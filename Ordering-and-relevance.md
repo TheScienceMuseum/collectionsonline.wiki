@@ -13,15 +13,19 @@ Matches in the following should have a significant effect on relevance.
 
   NB: Close proximity of terms ("IBM computer" should rank *far* higher than an object with both terms separately)
 
+
 ==== Order ==== 
  
+Boosting by category:
+
+The following categories are downgraded if other categories are present: Art / Models / NRM photographs / NRM Documents / NRM Railway Posters / NRM Pictorial Collections. We may want to add more over time, with a + or - score.
+
 Objects are boosted by:
 
   * On display
   * Image
   * If it includes approved web description
   * Google hit count (TBI)
-  * The following categories are downgraded if other categories are present: Art / Models / NRM photographs / NRM Documents / NRM Railway Posters / NRM Pictorial Collections
 
 NB. This is by no means a complete list, rather a first pass.
  
