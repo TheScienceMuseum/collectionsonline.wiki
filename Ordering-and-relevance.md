@@ -18,7 +18,7 @@ Matches in the following should have a significant effect on relevance.
  
 Boosting by category:
 
-The following categories are downgraded if other categories are present: Art / Models / NRM photographs / NRM Documents / NRM Railway Posters / NRM Pictorial Collections. We may want to add more over time, with a + or - score.
+The following categories are downgraded if other categories are present: Art / Models / NRM photographs / NRM Documents / NRM Railway Posters / NRM Pictorial Collections. Be good to investigate / come up with a solution that allows us to add/modify these over time, with a + or - (or numeric) weighting.
 
 Objects are boosted by:
 
