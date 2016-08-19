@@ -116,7 +116,35 @@ So here we can represent a multiword keyword "rolling stock" to a simplify synon
 
 This solutions needs to be done by an admin as the database need to be re-indexed and the settings of the index need to be updated and modified.
 
-- 1) define the synonym analyzer in the settings
-- 2) define the mapping where we need to apply the synonyms
-  - Re-index the database with the new mapping
-- 3) update when necessary the filter of the synonyms analyzer with the new list of synonyms (be sure to not change the name of the analyzer). **Each time you update the list of synonyms you will need to re-index the database to apply the analyzer to the existing documents**
+- 1) define and update the synonym analyzer in the settings of elasticsearch:
+
+```
+curl -XPUT "host/theindex/_settings" -d
+{
+  "settings": {
+    "analysis": {
+      "filter": {
+        "synonym_filter": {
+          "type": "synonym",
+          "synonyms": [
+            "train, locomotive"
+          ]
+        }
+      },
+      "analyzer": {
+        "synonyms": {
+          "tokenizer": "standard",
+          "filter": [
+            "lowercase",
+            "synonym_filter"
+          ]
+        }
+      }
+    }
+  }
+}
+```
+
+**You will need to repeat this step each time a new synonym is added to the filter**
+
+- 2) define the mapping where we need to apply the synonyms. We are currently using four fields to search, so we need to define at least the mapping for these fields. To change the mapping of the index you will need to re-index the database with the new mapping. Another way to add the synonyms is to use the multifield feature but it implies to create another field into the database. Re-indexing the database seems to be the clean solution. [Elasticsearch guide](https://www.elastic.co/blog/changing-mapping-with-zero-downtime) on how to re-index the database
