@@ -4,9 +4,13 @@ String replace analyser - replace slash with space/nothing, so people can search
 
 Number analyser? Get rid of leading zeros
 
+use `object_identifir_value_ngram`
+
 ### Accession Number
 
 Same as above but replacing dashes
+
+use `object_identifir_value_ngram`
 
 ### Maker
 
