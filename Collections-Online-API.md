@@ -2,9 +2,11 @@ The Collections Online API follows the [JSONAPI](http://jsonapi.org) specificati
 
 #### Quick examples
 
-`curl -ig -H "Accept: application/vnd.api+json" http://collection.sciencemuseum.org.uk/objects/co34119/thorn-ericsson-astrofon-telephone-1981-telephone`
-
+**Result set**
 `curl -ig -H "Accept: application/vnd.api+json" http://collection.sciencemuseum.org.uk/search?filter%5Bcategories%5D=Computing%20%26%20Data%20Processing`
+
+_Page_
+`curl -ig -H "Accept: application/vnd.api+json" http://collection.sciencemuseum.org.uk/objects/co34119/thorn-ericsson-astrofon-telephone-1981-telephone`
 
 
 ### `GET /search`
