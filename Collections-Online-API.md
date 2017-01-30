@@ -73,7 +73,7 @@ GET /search?q=Charles&page[number]=3&page[size]=1 HTTP/1.1
   "data": [
     {
       "type": "people", // or objects or documents
-      "id": "smga-people-26803",
+      "id": "cp22969",
       "attributes": {
         // Resource attributes TBC
       },
@@ -85,7 +85,7 @@ GET /search?q=Charles&page[number]=3&page[size]=1 HTTP/1.1
         "score": 0.076713204 // Relevance of result
       },
       "links": {
-        "self": "http://www.sciencemuseum.org.uk/people/smga-people-26803" // Link to this resource
+        "self": "http://collection.sciencemuseum.org.uk/people/cp22969" // Link to this resource
       }
     }
   ],
@@ -113,10 +113,10 @@ GET /search?q=Charles&page[number]=3&page[size]=1 HTTP/1.1
     }
   },
   "links": {
-    "first": "http://www.sciencemuseum.org.uk/search?q=Charles&page[number]=0&page[size]=1",
-    "last": "http://www.sciencemuseum.org.uk/search?q=Charles&page[number]=8&page[size]=1",
-    "prev": "http://www.sciencemuseum.org.uk/search?q=Charles&page[number]=2&page[size]=1",
-    "next": "http://www.sciencemuseum.org.uk/search?q=Charles&page[number]=4&page[size]=1"
+    "first": "http://collection.sciencemuseum.org.uk/search?q=Charles&page[number]=0&page[size]=1",
+    "last": "http://collection.sciencemuseum.org.uk/search?q=Charles&page[number]=8&page[size]=1",
+    "prev": "http://collection.sciencemuseum.org.uk/search?q=Charles&page[number]=2&page[size]=1",
+    "next": "http://collection.sciencemuseum.org.uk/search?q=Charles&page[number]=4&page[size]=1"
   }
 }
 ```
@@ -146,8 +146,13 @@ Get data for the given resource ID.
 
 #### Example
 
+`curl -ig -H "Accept: application/vnd.api+json" http://collection.sciencemuseum.org.uk/objects/co34119/thorn-ericsson-astrofon-telephone-1981-telephone`
+
+`curl -ig -H "Accept: application/vnd.api+json" http://collection.sciencemuseum.org.uk/search?filter%5Bcategories%5D=Computing%20%26%20Data%20Processing`
+
+
 ```js
-GET /objects/smgc-objects-62287/slide-punch-45-column-round-hole-c-1914 HTTP/1.1
+GET /objects/co34119/thorn-ericsson-astrofon-telephone-1981-telephone HTTP/1.1
 ```
 
 ```js
@@ -166,7 +171,7 @@ GET /objects/smgc-objects-62287/slide-punch-45-column-round-hole-c-1914 HTTP/1.1
       // Format: http://jsonapi.org/format/#document-compound-documents
     },
     "links": {
-      "self": "http://www.sciencemuseum.org.uk/objects/smgc-object-62287/slide-punch-45-column-round-hole-c-1914"
+      "self": "http://collection.sciencemuseum.org.uk/objects/co34119/thorn-ericsson-astrofon-telephone-1981-telephone"
     }
   }
 }
