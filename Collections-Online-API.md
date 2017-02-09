@@ -21,6 +21,7 @@ Search all collections.
 | Name           | Type    | Required | Description                                              |
 |----------------|:-------:|:--------:|----------------------------------------------------------|
 | q              | string  | Yes      | Search term                                              |
+| random         | integer | No       | Number of random records to return for the specified search criteria |
 | page[number]   | integer | No       | Zero indexed pagination page number to retrieve          |
 | page[size]     | integer | No       | Pagination page size (default 50, max 100)               |
 | fields[TYPE]   | string  | No       | CSV fields to return for a resource TYPE                 |
