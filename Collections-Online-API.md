@@ -13,7 +13,7 @@ curl -ig -H "Accept: application/json" http://collection.sciencemuseum.org.uk/se
 curl -ig -H "Accept: application/json" http://collection.sciencemuseum.org.uk/objects/co34119/thorn-ericsson-astrofon-telephone-1981-telephone
 ```
 
-The Collections Online API follows the [JSONAPI](http://jsonapi.org) specification.
+#### The Collections Online API follows the [JSONAPI](http://jsonapi.org) specification.
 
 ### `GET /search`
 Search all collections.
