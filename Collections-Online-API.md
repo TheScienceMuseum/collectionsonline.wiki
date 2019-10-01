@@ -5,7 +5,7 @@ https://github.com/TheScienceMuseum/collectionsonline-api
 
 **Result set**
 ```
-curl -ig -H "Accept: application/json" http://collection.sciencemuseumgroup.org.uk/search?filter%5Bcategories%5D=Computing%20%26%20Data%20Processing
+curl -ig -H "Accept: application/json" https://collection.sciencemuseumgroup.org.uk/search?filter%5Bcategories%5D=Computing%20%26%20Data%20Processing
 ```
 
 **Individual record**
