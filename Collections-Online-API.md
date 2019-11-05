@@ -101,7 +101,7 @@ GET /search?q=Charles&page[number]=3&page[size]=1 HTTP/1.1
         "score": 0.076713204 // Relevance of result
       },
       "links": {
-        "self": "http://collection.sciencemuseum.org.uk/people/cp22969" // Link to this resource
+        "self": "https://collection.sciencemuseumgroup.org.uk/people/cp22969" // Link to this resource
       }
     }
   ],
@@ -129,10 +129,10 @@ GET /search?q=Charles&page[number]=3&page[size]=1 HTTP/1.1
     }
   },
   "links": {
-    "first": "http://collection.sciencemuseum.org.uk/search?q=Charles&page[number]=0&page[size]=1",
-    "last": "http://collection.sciencemuseum.org.uk/search?q=Charles&page[number]=8&page[size]=1",
-    "prev": "http://collection.sciencemuseum.org.uk/search?q=Charles&page[number]=2&page[size]=1",
-    "next": "http://collection.sciencemuseum.org.uk/search?q=Charles&page[number]=4&page[size]=1"
+    "first": "https://collection.sciencemuseumgroup.org.uk/search?q=Charles&page[number]=0&page[size]=1",
+    "last": "https://collection.sciencemuseumgroup.org.uk/search?q=Charles&page[number]=8&page[size]=1",
+    "prev": "https://collection.sciencemuseumgroup.org.uk/search?q=Charles&page[number]=2&page[size]=1",
+    "next": "https://collection.sciencemuseumgroup.org.uk/search?q=Charles&page[number]=4&page[size]=1"
   }
 }
 ```
@@ -181,7 +181,7 @@ GET /objects/co34119/thorn-ericsson-astrofon-telephone-1981-telephone HTTP/1.1
       // Format: http://jsonapi.org/format/#document-compound-documents
     },
     "links": {
-      "self": "http://collection.sciencemuseum.org.uk/objects/co34119/thorn-ericsson-astrofon-telephone-1981-telephone"
+      "self": "https://collection.sciencemuseumgroup.org.uk/objects/co34119/thorn-ericsson-astrofon-telephone-1981-telephone"
     }
   }
 }
